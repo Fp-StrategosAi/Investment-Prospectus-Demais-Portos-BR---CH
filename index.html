@@ -1,0 +1,1453 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>巴西：下一个港口前沿 · Strategos</title>
+<style>
+:root{
+  --navy:#0F1A2C; --navy0:#0A1421; --navy1:#122036; --navy2:#1B2E49; --navy3:#22344f;
+  --gold:#C9A861; --goldhi:#E7D3A0; --golddim:#8A6D3B;
+  --cream:#F8F5EE; --ink:#1E2430; --mut:#9DB0C6; --mut2:#6F8199;
+  --lined:#263a57; --blue:#3E6E8E; --brown:#8A6D3B;
+  --serif:Georgia,"Times New Roman",serif;
+  --sans:"Calibri","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --ap:#7fa3c9; --pa:#7fc9a3; --pe:#C9A861; --ba:#c98f7f;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--navy0);color:#EAF0F7;font-family:var(--sans);
+  font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:700;margin:0}
+p{margin:0 0 14px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 34px}
+.gold{color:var(--gold)}
+.eyebrow{font-size:12.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-weight:700}
+button{font-family:var(--sans)}
+
+.bar{position:sticky;top:0;z-index:60;background:rgba(10,20,33,.88);
+  backdrop-filter:blur(9px);border-bottom:1px solid var(--lined);
+  display:flex;align-items:center;justify-content:space-between;padding:12px 26px;gap:12px}
+.bar .lockup{display:flex;align-items:center;gap:10px;color:#fff;font-family:var(--serif);font-weight:700;font-size:15px;letter-spacing:.02em}
+.bar .lockup .sq{width:11px;height:11px;background:var(--gold);display:inline-block}
+.bar .btns{display:flex;gap:12px;align-items:center}
+.bar .fresh{font-size:11px;color:var(--mut2);letter-spacing:.04em;display:none}
+@media(min-width:640px){.bar .fresh{display:inline}}
+.bar .navlink{font-size:12.5px;color:var(--mut);text-decoration:none;letter-spacing:.02em;display:none}
+@media(min-width:860px){.bar .navlink{display:inline}}
+.bar .navlink:hover{color:var(--gold)}
+.bar .btn{font-size:12.5px;letter-spacing:.09em;text-transform:uppercase;font-weight:700;
+  color:var(--navy);background:var(--gold);border:0;border-radius:3px;padding:9px 17px;cursor:pointer;
+  transition:.18s}
+.bar .btn:hover{background:var(--goldhi);transform:translateY(-1px)}
+
+section{position:relative;padding:84px 0}
+.kick{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.kick .num{font-family:var(--serif);color:var(--gold);font-size:15px;font-weight:700}
+.kick .ln{height:1px;width:46px;background:var(--gold);opacity:.6}
+h2.sh{font-size:33px;line-height:1.12;letter-spacing:-.4px;margin-bottom:14px}
+.lead{color:var(--mut);font-size:16.5px;max-width:760px}
+
+.hero{min-height:92vh;display:flex;flex-direction:column;justify-content:center;
+  padding:56px 0 66px;position:relative;overflow:hidden;
+  background:radial-gradient(1200px 640px at 78% 12%,rgba(201,168,97,.10),transparent 60%),
+             linear-gradient(180deg,#0B1626 0%,#0F1A2C 60%,#0A1421 100%)}
+.hero .wrap{position:relative;z-index:2}
+.badge-new{display:inline-flex;align-items:center;gap:8px;background:rgba(201,168,97,.12);
+  border:1px solid var(--golddim);border-radius:20px;padding:6px 14px;margin-bottom:18px;
+  color:var(--goldhi);font-size:12px;font-weight:700;letter-spacing:.04em}
+.badge-new .dot{width:6px;height:6px;border-radius:50%;background:#7fd1a3;box-shadow:0 0 0 3px rgba(127,209,163,.25)}
+.hero h1{font-size:60px;line-height:1.05;letter-spacing:-1.1px;margin:14px 0 16px}
+.hero h1 span{color:var(--gold)}
+.hero .tl{font-family:var(--serif);font-style:italic;color:#E4E9F1;font-size:22px;max-width:760px;margin-bottom:24px}
+.hero .sub{color:var(--mut);font-size:16.5px;max-width:680px;margin-bottom:32px}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-bottom:36px}
+.btn-g{background:var(--gold);color:var(--navy);font-weight:700;border:0;border-radius:4px;
+  padding:15px 26px;font-size:15px;letter-spacing:.02em;text-decoration:none;transition:.18s;
+  font-family:var(--sans);cursor:pointer;display:inline-block}
+.btn-g:hover{background:var(--goldhi);transform:translateY(-2px)}
+.btn-o{border:1px solid var(--navy3);color:#DCE4EE;border-radius:4px;padding:14px 24px;
+  font-size:15px;text-decoration:none;transition:.18s;background:transparent;cursor:pointer}
+.btn-o:hover{border-color:var(--gold);color:#fff}
+
+.gwrap{display:flex;gap:10px;flex-wrap:wrap}
+.gtag{display:flex;align-items:center;gap:7px;background:#0f1d30;border:1px solid var(--lined);
+  border-radius:20px;padding:7px 14px 7px 10px;font-size:12.5px;color:#DCE4EE}
+.gtag .sw{width:9px;height:9px;border-radius:50%;flex:none}
+
+.stripwrap{background:linear-gradient(180deg,#0A1421,#0D1728);border-top:1px solid var(--lined);border-bottom:1px solid var(--lined)}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.stat{padding:26px 14px;text-align:center;border-right:1px solid var(--lined);border-bottom:1px solid var(--lined);position:relative}
+.strip .stat:nth-child(4n){border-right:0}
+.strip .stat:nth-last-child(-n+4){border-bottom:0}
+.stat .v{font-family:var(--serif);font-weight:700;color:var(--gold);font-size:27px;line-height:1;letter-spacing:-.5px}
+.stat .v small{font-size:16px;color:var(--goldhi)}
+.stat .l{color:var(--mut);font-size:11.5px;margin-top:8px;line-height:1.35}
+
+[data-detail]{cursor:pointer}
+.hint{display:inline-flex;align-items:center;gap:4px;color:var(--gold);font-size:10.5px;font-weight:700;
+  letter-spacing:.05em;text-transform:uppercase;margin-top:12px;opacity:.9}
+.hint svg{width:10px;height:10px}
+.stat .hint{margin-top:9px;justify-content:center;opacity:.65;font-size:9.5px}
+.stat:hover .hint,.card:hover .hint,.pcard:hover .hint,.incard:hover .hint,.plrow:hover .hint,.dline:hover .hint,.lenscard:hover .hint{opacity:1}
+
+.grid{display:grid;gap:18px}
+.g5{grid-template-columns:repeat(5,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:linear-gradient(165deg,#132135,#0E1B2C);border:1px solid var(--lined);
+  border-radius:12px;padding:22px 20px;position:relative;transition:.25s}
+.card:hover{border-color:var(--golddim);transform:translateY(-3px);box-shadow:0 18px 40px -22px rgba(0,0,0,.8)}
+.ic{width:40px;height:40px;color:var(--gold);margin-bottom:12px}
+.ic svg{width:100%;height:100%}
+.card h3{font-size:17px;margin-bottom:7px;color:#F2F5FA}
+.card p{color:var(--mut);font-size:13.5px;margin:0}
+.tagline{display:inline-block;margin-top:14px;font-size:11.5px;font-weight:700;letter-spacing:.05em;
+  text-transform:uppercase;color:var(--gold);border:1px solid var(--golddim);border-radius:20px;padding:4px 12px}
+
+.chip{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;
+  padding:3px 9px;border-radius:3px;color:#fff}
+.chip.dir{background:var(--golddim)} .chip.ind{background:#37607e} .chip.mix{background:#5b5330}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;
+  padding:3px 8px;border-radius:3px;color:#fff;white-space:nowrap}
+.tag.fato{background:var(--golddim)} .tag.inf{background:var(--blue)} .tag.hip{background:#5b4c28}
+
+.light{background:var(--cream);color:var(--ink)}
+.light h2.sh{color:var(--navy)} .light .lead{color:#4a5464}
+.light .kick .num,.light .kick .ln{color:var(--gold)}
+.fitcard{background:#fff;border:1px solid #e6ddca}
+.fitcard h3{color:var(--navy);font-size:17px}
+.fitcard p{color:#5a6373;font-size:13.5px}
+.fitcard .ic{color:var(--golddim)}
+.fitcard .hint{color:var(--golddim)}
+.light .lenscard{background:#fff;border-color:#e6ddca}
+.light .lenscard .lk{color:var(--golddim)}
+.light .lenscard p{color:#5a6373}
+.light .statuspill.now{background:rgba(58,140,110,.12);color:#2f7a5c;border-color:rgba(58,140,110,.35)}
+.light .statuspill.future{background:rgba(138,109,59,.1);color:var(--golddim);border-color:var(--golddim)}
+
+/* Lens strip — the five analytical lenses, used inside each port section */
+.lenses{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:22px 0 30px}
+.lenscard{background:#0f1d30;border:1px solid var(--lined);border-radius:10px;padding:16px 15px;transition:.2s}
+.lenscard:hover{border-color:var(--golddim)}
+.lenscard .lk{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:8px}
+.lenscard p{color:#C7D2E0;font-size:12.8px;margin:0}
+
+/* Port section accent bar */
+.portsec{border-top:3px solid var(--accent, var(--gold))}
+.portsec .eyebrow{color:var(--accent, var(--gold))}
+.portsec .kick .num,.portsec .kick .ln{color:var(--accent, var(--gold))}
+
+.statuspill{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:700;letter-spacing:.04em;
+  text-transform:uppercase;padding:5px 12px;border-radius:20px;margin-bottom:14px}
+.statuspill.now{background:rgba(127,209,163,.14);color:#7fd1a3;border:1px solid rgba(127,209,163,.35)}
+.statuspill.future{background:rgba(201,168,97,.14);color:var(--goldhi);border:1px solid var(--golddim)}
+.statuspill .dot{width:6px;height:6px;border-radius:50%;background:currentColor}
+
+.mapwrap{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--lined);
+  background:radial-gradient(1000px 560px at 34% 30%,#132540,#0A1421)}
+.mapwrap svg{display:block;width:100%;height:auto;max-height:78vh;margin:0 auto}
+.mapnode{cursor:pointer}
+.mapnode circle.hit{fill:transparent}
+.mapnode:hover .ring,.mapnode.active .ring{stroke:var(--goldhi)}
+.mapnode:hover text.nodelabel,.mapnode.active text.nodelabel{fill:var(--goldhi)}
+.pulse{animation:pulse 2.6s ease-out infinite}
+@keyframes pulse{0%{r:6;opacity:.7}80%{r:22;opacity:0}100%{r:22;opacity:0}}
+
+.pl{display:flex;flex-direction:column;gap:14px;margin-top:8px}
+.plrow{display:grid;grid-template-columns:230px 1fr auto;align-items:center;gap:16px;background:transparent;
+  border-radius:10px;padding:8px 10px;transition:.2s;border:1px solid transparent}
+.plrow:hover{background:#0f1d30;border-color:var(--lined)}
+.plrow .nm{color:#E6ECF4;font-size:14px}
+.plrow .nm small{display:block;color:var(--mut2);font-size:11.5px;margin-top:2px}
+.track{height:15px;background:#0c1626;border:1px solid var(--lined);border-radius:9px;overflow:hidden}
+.fill{height:100%;background:linear-gradient(90deg,var(--golddim),var(--gold));width:0;border-radius:9px;
+  transition:width 1.3s cubic-bezier(.2,.7,.2,1)}
+.plrow .val{font-family:var(--serif);color:var(--gold);font-weight:700;font-size:15.5px;min-width:110px;text-align:right}
+.plrow .val small{display:block;color:var(--mut2);font-size:10.5px;font-family:var(--sans);font-weight:400}
+
+.charts{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.panel{background:linear-gradient(165deg,#132135,#0E1B2C);border:1px solid var(--lined);border-radius:14px;padding:24px;min-width:0}
+.panel.wide{grid-column:1/-1}
+.panel h4{color:#F2F5FA;font-size:15.5px;margin-bottom:4px}
+.panel .cap{color:var(--mut2);font-size:12px;margin-bottom:18px}
+.bars{display:flex;align-items:flex-end;gap:16px;height:190px;padding-top:10px;min-width:0}
+.barcol{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;min-width:0}
+.bar{width:100%;max-width:56px;background:linear-gradient(180deg,var(--gold),var(--golddim));
+  border-radius:7px 7px 0 0;height:0;transition:height 1.2s cubic-bezier(.2,.7,.2,1);position:relative}
+.bar.muted{background:linear-gradient(180deg,#4a5f7d,#2c3d54)}
+.barcol .bv{font-family:var(--serif);color:var(--gold);font-weight:700;font-size:14.5px;margin-bottom:8px;text-align:center}
+.barcol.muted .bv{color:#8fa3bd}
+.barcol .bl{color:var(--mut);font-size:10.8px;margin-top:9px;text-align:center;line-height:1.25}
+.delta{display:inline-block;margin-top:12px;color:#7fd1a3;font-weight:700;font-size:12.5px}
+.delta.warn{color:var(--goldhi)}
+.leg{display:flex;flex-direction:column;gap:7px}
+.leg div{display:flex;align-items:center;gap:8px;color:var(--mut);font-size:12.5px}
+.leg .sw{width:11px;height:11px;border-radius:3px;flex:none}
+.hbar-row{display:grid;grid-template-columns:170px 1fr 78px;align-items:center;gap:10px;margin-bottom:11px;min-width:0}
+.hbar-row .hn{font-size:12.5px;color:var(--mut);min-width:0;overflow-wrap:break-word}
+.hbar-track{height:12px;background:#0c1626;border:1px solid var(--lined);border-radius:7px;overflow:hidden;min-width:0}
+.hbar-fill{height:100%;border-radius:7px;width:0;transition:width 1.1s cubic-bezier(.2,.7,.2,1)}
+.hbar-row .hv{font-size:12px;color:var(--gold);text-align:right;font-weight:700}
+
+.cmptable{width:100%;border-collapse:collapse;font-size:13px}
+.cmptable th{text-align:left;color:var(--gold);font-size:11px;letter-spacing:.06em;text-transform:uppercase;
+  padding:10px 14px;border-bottom:2px solid var(--lined)}
+.cmptable td{padding:13px 14px;border-bottom:1px solid var(--lined);color:#DCE4EE}
+.cmptable tr:hover td{background:#0f1d30}
+.cmptable td.hd{font-family:var(--serif);font-weight:700;color:#fff}
+.cmptable .sub{display:block;color:var(--mut2);font-size:11px;margin-top:2px}
+
+.proj{display:grid;grid-template-columns:repeat(5,1fr);gap:15px}
+.pcard{background:linear-gradient(180deg,#14243b,#0E1B2C);border:1px solid var(--lined);
+  border-radius:13px;padding:20px 17px;text-align:left;transition:.25s;position:relative;overflow:hidden}
+.pcard::before{content:"";position:absolute;left:0;top:0;height:4px;width:100%;
+  background:linear-gradient(90deg,var(--gold),transparent)}
+.pcard:hover{transform:translateY(-4px);border-color:var(--golddim)}
+.pcard h4{color:#F2F5FA;font-size:14.5px;line-height:1.22;margin-bottom:7px}
+.pcard p{color:var(--mut);font-size:12.5px;margin:0 0 11px}
+.pcard .ln{font-size:10.5px;color:var(--gold);letter-spacing:.03em}
+
+.inc{display:grid;grid-template-columns:repeat(5,1fr);gap:15px}
+.incard{text-align:center;background:#0f1d30;border:1px solid var(--lined);border-radius:12px;padding:22px 14px;transition:.2s}
+.incard:hover{border-color:var(--golddim);transform:translateY(-3px)}
+.incard .k{font-family:var(--serif);color:var(--gold);font-weight:700;font-size:21px;margin:8px 0 4px}
+.incard .l{color:var(--mut);font-size:11.5px}
+
+.cta-final{background:linear-gradient(160deg,#12233a,#0C1A2B);border-top:1px solid var(--lined)}
+.team{display:flex;gap:14px;flex-wrap:wrap;margin:18px 0 28px}
+.pill2{background:#0f1d30;border:1px solid var(--lined);border-radius:30px;padding:9px 18px;color:#DCE4EE;font-size:13px}
+.pill2 b{color:var(--gold)}
+.contact2{display:flex;gap:24px;flex-wrap:wrap;align-items:center;margin-top:6px}
+.contact2 .nm{font-family:var(--serif);font-weight:700;font-size:19px;color:#fff}
+.contact2 .rl{color:var(--mut);font-size:13px}
+.contact2 .ch{color:var(--gold);font-weight:600;font-size:14.5px}
+.disc{color:var(--mut2);font-size:11.5px;font-style:italic;border-top:1px solid var(--lined);
+  margin-top:44px;padding-top:16px;max-width:900px}
+
+.modal-overlay{position:fixed;inset:0;background:rgba(6,11,19,.74);backdrop-filter:blur(3px);
+  display:none;align-items:center;justify-content:center;z-index:300;padding:20px}
+.modal-overlay.open{display:flex}
+.modal-card{background:linear-gradient(165deg,#16283f,#14243b,#0E1B2C);border:1px solid var(--lined);
+  border-radius:16px;max-width:660px;width:100%;max-height:88vh;overflow-y:auto;
+  padding:32px 32px 26px;position:relative;box-shadow:0 30px 90px -20px rgba(0,0,0,.7)}
+.modal-close{position:absolute;top:16px;right:16px;width:34px;height:34px;border-radius:50%;
+  background:#0f1d30;border:1px solid var(--lined);color:#DCE4EE;font-size:18px;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;transition:.18s;line-height:1}
+.modal-close:hover{border-color:var(--gold);color:#fff;transform:rotate(90deg)}
+.modal-tags{display:flex;gap:7px;margin-bottom:14px;flex-wrap:wrap}
+.modal-card h3{font-size:22px;color:#fff;margin-bottom:5px;padding-right:30px;line-height:1.22}
+.modal-card .msub{color:var(--gold);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;
+  margin-bottom:16px;font-weight:700}
+.modal-stats{display:flex;gap:22px;flex-wrap:wrap;margin:14px 0 18px;padding:15px 0;
+  border-top:1px solid var(--lined);border-bottom:1px solid var(--lined)}
+.modal-stats .m{min-width:82px}
+.modal-stats .m .v{font-family:var(--serif);color:var(--gold);font-weight:700;font-size:19px;line-height:1.1}
+.modal-stats .m .l{color:var(--mut);font-size:11px;margin-top:3px}
+.modal-body p{color:#CBD5E3;font-size:14px;margin:0 0 12px;text-align:left;line-height:1.66}
+.modal-body ul{margin:0 0 12px;padding-left:19px}
+.modal-body li{color:#CBD5E3;font-size:13.4px;margin-bottom:7px;line-height:1.5}
+.modal-body b{color:#F2F5FA}
+.modal-src{color:var(--mut2);font-size:11.5px;font-style:italic;margin-top:14px;padding-top:12px;
+  border-top:1px dashed var(--lined)}
+body.modalopen{overflow:hidden}
+
+.rv{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}
+  .fill,.bar,.hbar-fill{transition:none}}
+
+@media (max-width:1000px){
+  .strip{grid-template-columns:repeat(4,1fr)}
+  .g4,.g5{grid-template-columns:repeat(2,1fr)} .proj,.inc{grid-template-columns:repeat(3,1fr)}
+  .lenses{grid-template-columns:repeat(1,1fr)}
+  .charts{grid-template-columns:1fr} .inc{grid-template-columns:repeat(3,1fr)}
+  .hero h1{font-size:42px} .plrow{grid-template-columns:150px 1fr auto}
+  .cmptable{font-size:12px} .cmptable th,.cmptable td{padding:9px 8px}
+}
+@media (max-width:680px){
+  .wrap{padding:0 20px} section{padding:58px 0} .hero h1{font-size:32px}
+  .strip{grid-template-columns:repeat(2,1fr)}
+  .strip .stat:nth-child(2n){border-right:0} .strip .stat:nth-child(4n){border-right:1px solid var(--lined)}
+  .strip .stat:nth-last-child(-n+2){border-bottom:0} .strip .stat:nth-last-child(-n+4){border-bottom:1px solid var(--lined)}
+  .g4,.g3,.g2,.g5,.proj,.inc{grid-template-columns:1fr} h2.sh{font-size:23px}
+  .plrow{grid-template-columns:1fr;gap:8px} .plrow .val{text-align:left}
+  .modal-card{padding:24px 20px 20px}
+  .hbar-row{grid-template-columns:96px 1fr 54px;gap:7px}
+  .hbar-row .hn{font-size:11.5px}
+  .panel{padding:18px}
+  .cmptable{display:block;overflow-x:auto;white-space:nowrap}
+}
+
+@media print{
+  body{background:#fff;color:#111}
+  .bar,.modal-overlay{display:none}
+  section{padding:22px 0;page-break-inside:avoid}
+  .hero{min-height:auto}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  @page{margin:12mm}
+}
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <div class="lockup"><span class="sq"></span> STRATEGOS</div>
+  <div class="btns">
+    <a class="navlink" href="#amapa">阿马帕</a>
+    <a class="navlink" href="#para">帕拉</a>
+    <a class="navlink" href="#suape">苏阿佩</a>
+    <a class="navlink" href="#bahia">巴伊亚</a>
+    <a class="navlink" href="#riscos">风险</a>
+    <span class="fresh">数据更新 · 2026年7月</span>
+    <button class="btn" onclick="window.print()">保存为 PDF</button>
+  </div>
+</div>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="badge-new"><span class="dot"></span> 战略情报 · 4个港口、5重分析视角、运营商匹配矩阵与风险登记册 · 2026年7月</div>
+    <div class="eyebrow">Strategos AI Consulting · 保密文件</div>
+    <h1>巴西：下一个港口<span>前沿</span></h1>
+    <div class="tl">当世界仍在争夺那些既有的港口时，巴西的四个州正在建设那些日后将真正举足轻重的港口。</div>
+    <p class="sub">阿马帕、帕拉、伯南布哥与巴伊亚四州，今日集中了巴西海岸线上最不对称的四种局面：一处结果尚未揭晓的石油勘探前沿、亚马逊地区最主要的外运走廊、APM码头公司在拉丁美洲的首个100%电气化码头，以及一座刚获批66亿雷亚尔融资的绿地港口。它们当中，尚无一个进入全球运营商的常规视野——目前如此。</p>
+    <div class="cta">
+      <a class="btn-g" href="#panorama">查看宏观全景</a>
+      <a class="btn-o" href="#mapa">探索地图</a>
+    </div>
+    <div class="gwrap">
+      <div class="gtag"><span class="sw" style="background:var(--ap)"></span>阿马帕 · 现状＋未来（石油）</div>
+      <div class="gtag"><span class="sw" style="background:var(--pa)"></span>帕拉 · 亚马逊＋北弧</div>
+      <div class="gtag"><span class="sw" style="background:var(--pe)"></span>苏阿佩（伯南布哥）· 工业＋能源</div>
+      <div class="gtag"><span class="sw" style="background:var(--ba)"></span>巴伊亚 · 萨尔瓦多＋南方港</div>
+    </div>
+  </div>
+</section>
+
+<div class="stripwrap">
+  <div class="wrap">
+    <div class="strip">
+      <div class="stat" data-detail="s_brasil"><div class="v">14 <small>亿吨</small></div><div class="l">2025年巴西港口吞吐量 · 历史新高</div><div class="hint"><svg><use href="#i-arrow"/></svg>分析</div></div>
+      <div class="stat" data-detail="s_combinado"><div class="v">约1.98 <small>亿吨</small></div><div class="l">2025年所分析四州的合计吞吐量</div><div class="hint"><svg><use href="#i-arrow"/></svg>分析</div></div>
+      <div class="stat" data-detail="s_china"><div class="v">30%</div><div class="l">2020–25年美洲在中国港口融资中的占比（2000–20年为10.8%）</div><div class="hint"><svg><use href="#i-arrow"/></svg>分析</div></div>
+      <div class="stat" data-detail="s_shanghai"><div class="v">5500 <small>万TEU</small></div><div class="l">2025年上海——巴西尚无港口能与之比肩的全球标尺</div><div class="hint"><svg><use href="#i-arrow"/></svg>分析</div></div>
+      <div class="stat" data-detail="s_suapeapm"><div class="v">R$16 <small>亿</small></div><div class="l">APM码头公司在苏阿佩的100%电气化新码头——拉美首例</div><div class="hint"><svg><use href="#i-arrow"/></svg>分析</div></div>
+      <div class="stat" data-detail="s_portosul"><div class="v">R$65.9 <small>亿</small></div><div class="l">南方港（伊列乌斯）融资，2026年7月经商船队基金批准</div><div class="hint"><svg><use href="#i-arrow"/></svg>分析</div></div>
+      <div class="stat" data-detail="s_petroleo"><div class="v">57 <small>亿桶</small></div><div class="l">亚马逊河口盆地潜在储量估算（EPE）——假设，未经证实</div><div class="hint"><svg><use href="#i-arrow"/></svg>分析</div></div>
+      <div class="stat" data-detail="s_leiloes"><div class="v">R$200 <small>亿</small></div><div class="l">2026年前联邦港口招标项目储备（约50个区域）</div><div class="hint"><svg><use href="#i-arrow"/></svg>分析</div></div>
+    </div>
+  </div>
+</div>
+
+<section id="panorama" class="portsec">
+  <div class="wrap">
+    <div class="kick"><span class="num">01</span><span class="ln"></span><span class="eyebrow">宏观全景</span></div>
+    <h2 class="sh rv">巴西的港口体系，已不再是五年前的那一个</h2>
+    <p class="lead rv" style="margin-bottom:26px">三股力量正同时汇聚：全国吞吐量创下纪录、一份史无前例的联邦特许经营议程，以及中国资本对巴西港口资产明确的兴趣。这三者，没有一项集中在东南部。</p>
+
+    <div class="grid g3">
+      <div class="card" data-detail="m_recorde">
+        <h3>一个去中心化的全国纪录</h3>
+        <p>2025年吞吐14亿吨（+6.1%）。增长最快的地方并不在桑托斯——而在北弧，其中帕拉州一州即已占全国货运总量的9%。</p>
+        <div class="hint"><svg><use href="#i-arrow"/></svg>查看分析</div>
+      </div>
+      <div class="card" data-detail="m_leiloes">
+        <h3>迄今规模最大的特许经营议程</h3>
+        <p>预计带动200亿雷亚尔投资，到2026年将有约50个新港口区域进入招标——从维拉多孔迪到穆库里佩，从伊塔瓜伊到桑托斯10号码头。入场窗口是现在，而非2030年。</p>
+        <div class="hint"><svg><use href="#i-arrow"/></svg>查看分析</div>
+      </div>
+      <div class="card" data-detail="m_china">
+        <h3>中国资本已经在桌上</h3>
+        <p>招商局港口与中远海运正公开竞逐巴西港口史上最大规模的租赁项目（桑托斯10号码头）。这并非假设——而是有名有姓、有金额可查的既有事实。</p>
+        <div class="hint"><svg><use href="#i-arrow"/></svg>查看分析</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="benchmark" class="light">
+  <div class="wrap">
+    <div class="kick"><span class="num">02</span><span class="ln"></span><span class="eyebrow" style="color:var(--golddim)">竞争情报</span></div>
+    <h2 class="sh rv">标尺是全球性的——而巴西尚未进入这把标尺</h2>
+    <p class="lead rv" style="margin-bottom:26px">没有任何巴西港口能在体量上与亚洲的大型集装箱枢纽竞争。这并不是本文的论点。论点在于：那些正在争夺这些已趋饱和枢纽的运营商，手中早已有过剩资本在寻找下一个前沿——而巴西提供了其中四个。</p>
+
+    <div class="charts">
+      <div class="panel">
+        <h4>全球五大集装箱港口</h4>
+        <div class="cap">2025年吞吐量 · 单位：百万TEU · 比较尺度</div>
+        <div class="bars">
+          <div class="barcol"><div class="bv">55.0</div><div class="bar" data-h="100"></div><div class="bl">上海<br>中国</div></div>
+          <div class="barcol"><div class="bv">44.7</div><div class="bar" data-h="81"></div><div class="bl">新加坡</div></div>
+          <div class="barcol"><div class="bv">31.1</div><div class="bar" data-h="57"></div><div class="bl">宁波－<br>舟山</div></div>
+          <div class="barcol"><div class="bv">≈14.0</div><div class="bar" data-h="25"></div><div class="bl">鹿特丹<br>欧洲</div></div>
+          <div class="barcol muted"><div class="bv">5.9</div><div class="bar muted" data-h="11"></div><div class="bl">桑托斯<br>巴西最大</div></div>
+        </div>
+        <span class="delta warn">上海一港的吞吐量，约为巴西最大港口的9倍</span>
+      </div>
+      <div class="panel">
+        <h4>全球三大港口运营商</h4>
+        <div class="cap">年吞吐能力（按权益调整）· 单位：百万TEU · 2024年</div>
+        <div class="bars">
+          <div class="barcol"><div class="bv">67</div><div class="bar" data-h="100"></div><div class="bl">PSA<br>International</div></div>
+          <div class="barcol"><div class="bv">54</div><div class="bar" data-h="81"></div><div class="bl">COSCO<br>Shipping Ports</div></div>
+          <div class="barcol"><div class="bv">51</div><div class="bar" data-h="76"></div><div class="bl">China<br>Merchants</div></div>
+        </div>
+        <span class="delta">排名第二与第三者，均已公开竞逐巴西资产</span>
+      </div>
+      <div class="panel wide" data-detail="m_tonelagem">
+        <h4>为何仅看TEU会误导观察巴西的人</h4>
+        <div class="cap">巴西的货种结构以散货为主，而非集装箱</div>
+        <p style="color:#4a5464;font-size:13.5px;margin:0">桑托斯港2025年吞吐1.864亿吨——但集装箱仅590万TEU。按集装箱排名，它位列全球第39至40位；若按货物总吨位排名，则可与欧洲的重量级港口比肩。本文件所分析的四个标的，除苏阿佩部分例外，主要都是<b>散货与能源</b>类资产——这彻底改变了"谁才是天然买家"这一问题的答案。</p>
+        <div class="hint"><svg><use href="#i-arrow"/></svg>查看分析</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="mapa">
+  <div class="wrap">
+    <div class="kick"><span class="num">03</span><span class="ln"></span><span class="eyebrow">交互式地图</span></div>
+    <h2 class="sh rv">从阿马帕到巴伊亚：四个入口</h2>
+    <p class="lead rv" style="margin-bottom:22px">点击任一港口即可直达其完整分析。灰色标记（桑托斯、佩塞姆、FZA-M-59区块）为供比例与背景参照之用。</p>
+    <div class="mapwrap rv">
+<svg id="brmap" viewBox="0 0 760 980" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="portglow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#C9A861" stop-opacity=".45"/><stop offset="100%" stop-color="#C9A861" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="edgeT" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#0A1421" stop-opacity="1"/><stop offset="1" stop-color="#0A1421" stop-opacity="0"/>
+          </linearGradient>
+          <linearGradient id="edgeB" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#0A1421" stop-opacity="0"/><stop offset="1" stop-color="#0A1421" stop-opacity="1"/>
+          </linearGradient>
+        </defs>
+        <g stroke="#1c3453" stroke-width="1" opacity=".3">
+          <path d="M112.857,822.857L112.857,167.143M234.286,822.857L234.286,167.143M355.714,822.857L355.714,167.143M477.143,822.857L477.143,167.143M598.571,822.857L598.571,167.143M40,798.571L100.714,798.571L161.429,798.571L222.143,798.571L282.857,798.571L343.571,798.571L404.286,798.571L465,798.571L525.714,798.571L586.429,798.571L647.143,798.571L707.857,798.571L720,798.571M40,677.143L100.714,677.143L161.429,677.143L222.143,677.143L282.857,677.143L343.571,677.143L404.286,677.143L465,677.143L525.714,677.143L586.429,677.143L647.143,677.143L707.857,677.143L720,677.143M40,555.714L100.714,555.714L161.429,555.714L222.143,555.714L282.857,555.714L343.571,555.714L404.286,555.714L465,555.714L525.714,555.714L586.429,555.714L647.143,555.714L707.857,555.714L720,555.714M40,434.286L100.714,434.286L161.429,434.286L222.143,434.286L282.857,434.286L343.571,434.286L404.286,434.286L465,434.286L525.714,434.286L586.429,434.286L647.143,434.286L707.857,434.286L720,434.286M40,312.857L100.714,312.857L161.429,312.857L222.143,312.857L282.857,312.857L343.571,312.857L404.286,312.857L465,312.857L525.714,312.857L586.429,312.857L647.143,312.857L707.857,312.857L720,312.857M40,191.429L100.714,191.429L161.429,191.429L222.143,191.429L282.857,191.429L343.571,191.429L404.286,191.429L465,191.429L525.714,191.429L586.429,191.429L647.143,191.429L707.857,191.429L720,191.429"/>
+        </g>
+        <path d="M40,312.857L720,312.857" stroke="#2a4468" stroke-width="1.4" stroke-dasharray="2 6" opacity=".65"/>
+        <text x="722" y="304.9" fill="#4a648a" font-size="10" letter-spacing="1" text-anchor="end">赤道</text>
+
+        <g fill="#16283f" stroke="#2a4468" stroke-width="1" stroke-linejoin="round">
+          <path d="M0,110.014L4.106,112.413L10.838,116.755L20.28,124.977L22.991,128.139L24.739,129.614L27.624,133.198L28.411,134.926L28.324,141.925L25.876,146.647L25.264,150.188L25.089,154.952L23.69,157.651L25.613,156.175L26.138,151.917L27.799,149.303L29.898,146.478L32.783,145.804L35.843,146.984L38.291,147.195L40.389,148.038L45.023,152.591L49.569,156.217L51.143,159.084L55.952,160.518L58.749,162.794L59.624,164.776L60.236,169.919L59.274,177.719L59.536,178.098L59.536,178.098L59.886,178.604L60.848,175.779L61.022,173.545L61.722,171.268L62.946,168.612L65.044,167.305L77.284,168.654L82.88,169.919L90.049,172.112L91.098,174.43L91.098,172.112L90.748,169.751L92.759,168.064L97.131,167.474L103.688,168.275L109.283,167.305L116.89,167.432L128.518,169.329L133.676,170.636L135.862,171.816L136.212,173.924L136.037,176.623L135.163,179.237L133.327,182.694L135.075,181.429L137.436,175.021L139.097,172.744L140.845,172.449L150.375,177.761L154.834,178.225L163.839,181.092L167.162,184.802L174.681,190.915L178.615,192.812L178.702,194.456L177.828,196.986L180.364,194.752L184.298,198.293L185.435,200.022L186.659,203.226L186.221,205.292L185.697,206.346L185.609,207.147L186.833,206.008L187.445,205.123L187.708,202.973L188.582,200.317L189.893,200.274L190.943,201.877L193.041,208.749L193.828,210.14L194.177,212.332L194.003,213.302L194.177,214.229L196.451,210.056L196.713,208.158L198.811,208.074L202.046,210.266L204.669,213.428L208.166,223.673L208.691,233.159L210.177,238.134L214.199,248.463L214.461,250.361L215.073,252.679L216.385,255.125L217.783,259.172L217.871,259.931L216.909,261.027L218.308,261.111L219.532,261.744L220.319,264.316L221.281,266.044L223.117,268.405L226.876,269.206L229.761,269.501L232.996,270.808L235.357,272.537L237.193,278.355L236.581,282.023L236.756,284.595L235.794,285.607L233.171,287.293L232.559,288.22L227.138,292.563L225.914,294.629L223.029,297.369L220.144,302.639L215.947,307.445L214.461,308.668L212.188,308.963L210.789,309.68L207.554,313.601L203.095,314.908L202.746,317.184L200.21,322.412L197.937,325.237L196.538,326.207L192.953,331.35L192.516,333.627L192.516,337.59L190.068,339.993L187.62,341.553L187.271,344.926L186.221,346.064L185.26,346.823L180.189,345.938L172.233,349.648L169.61,350.533L178.178,350.744L180.976,352.683L187.008,351.376L194.265,346.739L197.063,345.727L202.746,342.565L205.106,340.457L209.303,337.927L210.177,336.831L212.538,335.608L213.849,337.126L213.937,338.096L212.013,339.951L212.538,341.131L213.762,342.649L214.199,344.715L214.374,346.275L215.161,349.057L217.783,352.768L217.871,354.032L217.521,355.634L218.745,356.984L220.057,357.785L224.515,361.79L227.925,359.555L230.111,358.923L231.422,357.953L234.308,357.363L236.668,358.29L241.127,359.64L244.362,358.206L250.919,354.918L248.908,360.736L247.422,366.09L246.285,368.24L245.149,374.058L244.012,375.618L243.138,377.389L244.624,376.757L245.848,375.913L247.422,373.679L248.646,369.8L253.455,359.387L254.853,358.459L258.788,357.279L265.607,348.973L268.318,349.015L269.979,350.912L271.64,352.051L271.99,349.774L274.35,348.847L271.902,347.708L271.465,346.696L271.29,345.01L272.951,342.691L271.902,340.668L275.399,338.096L275.137,336.199L276.361,334.597L277.935,332.952L279.771,332.151L280.033,330.76L281.17,330.17L282.044,330.001L283.793,331.561L285.716,329.706L287.552,328.989L288.339,329.284L289.388,330.128L290.437,330.465L291.312,330.296L293.585,329.116L295.683,331.055L296.994,331.477L296.645,330.381L295.945,329.411L296.47,328.568L297.432,328.062L300.579,328.525L302.24,329.369L304.076,330.971L306.524,331.097L308.535,330.929L309.759,331.814L311.77,331.772L312.732,333.163L315.792,335.102L316.404,336.409L318.852,337.084L321.212,337.885L323.66,338.096L326.108,337.885L326.196,339.571L328.032,340.035L330.305,339.656L332.141,341.679L336.775,343.239L340.097,345.6L342.196,345.179L344.556,345.811L347.179,350.912L347.704,354.58L348.84,354.074L349.889,352.43L351.288,349.437L353.824,348.467L355.048,349.606L357.671,351.461L359.856,353.442L360.818,354.749L362.479,354.96L361.08,356.562L362.479,356.393L364.14,355.255L365.627,357.574L366.763,360.103L366.938,362.717L365.889,364.193L365.015,365.12L363.965,366.975L362.829,367.271L361.605,367.861L363.004,369.21L363.878,370.475L365.976,367.018L367.375,366.048L369.386,365.5L370.523,367.987L370.698,370.306L367.375,371.276L367.375,373.131L366.326,374.143L365.714,375.365L365.189,377.853L364.49,379.961L362.479,389.152L362.479,390.669L364.84,389.067L369.386,384.345L370.785,379.371L372.534,374.438L374.457,372.878L375.681,372.878L377.43,373.426L377.517,375.028L377.255,375.956L375.331,378.401L374.544,379.75L375.331,381.099L379.703,377.01L381.626,375.618L383.287,375.871L386.61,374.016L393.254,373.637L393.691,371.487L395.09,370.559L398.675,370.812L405.844,372.709L408.38,374.269L412.139,375.745L414.15,377.473L422.543,380.677L428.576,381.015L431.548,379.539L435.308,381.057L437.319,382.785L441.166,383.671L445.1,384.177L448.16,382.954L455.854,382.533L465.646,380.762L471.416,381.183L477.973,382.364L482.695,385.357L486.629,387.086L488.99,388.772L492.836,390.501L501.055,395.181L503.94,397.879L509.011,401.589L514.169,403.149L516.967,406.985L519.153,408.756L524.486,415.249L530.693,419.802L534.803,424.397L542.671,427.307L545.731,432.155L551.064,432.745L553.338,433.462L556.135,435.528L559.982,436.666L564.878,436.329L570.386,436.582L574.758,435.612L585.249,437.425L586.911,438.31L589.009,440.376L592.856,448.049L595.129,456.566L596.265,463.058L598.888,468.118L600.287,477.646L601.511,480.639L601.599,482.916L602.648,483.464L603.26,489.872L602.998,492.444L602.036,495.817L601.948,497.292L602.123,498.262L601.686,499.653L601.511,501.002L602.56,504.038L602.56,506.441L601.249,509.392L599.413,517.023L594.779,529.756L590.32,537.049L584.113,544.554L580.004,548.475L578.43,548.896L576.944,548.095L577.993,550.203L577.031,552.016L572.922,557.539L568.9,561.165L564.616,567.489L564.266,567.615L558.846,570.061L555.611,572.042L551.502,575.626L547.742,581.317L546.955,582.076L545.556,581.655L545.556,584.564L542.322,589.117L541.36,589.792L541.36,588.527L541.972,587.515L542.234,586.461L542.147,585.238L541.272,586.124L539.349,589.581L539.961,592.068L538.562,595.863L533.316,606.698L526.759,615.846L525.273,618.629L519.852,624.784L515.918,627.736L514.869,627.778L513.557,627.525L512.945,622.803L509.798,619.936L508.923,619.43L507.612,622.466L506.563,623.309L504.989,623.477L506.65,624.784L507.175,626.302L505.514,629.38L505.426,632.162L502.454,635.198L500.705,637.432L499.831,640.257L499.219,642.871L500.618,642.154L501.23,642.702L501.667,643.503L501.405,644.726L500.443,647.003L500.618,652.652L500.268,653.917L501.23,655.308L502.279,652.947L502.803,653.622L500.006,668.757L501.142,675.587L501.492,683.303L502.803,690.849L504.202,697.595L504.29,698.143L502.366,705.943L499.918,713.658L498.432,719.982L497.47,726.77L496.508,730.058L496.159,733.389L497.295,741.315L497.645,742.79L494.672,746.332L491.438,748.06L489.602,749.747L485.667,756.113L483.481,765.557L483.394,770.532L484.443,781.03L483.656,785.33L482.432,788.155L480.946,790.052L477.099,792.286L473.689,797.809L472.203,803.585L469.842,805.693L469.405,808.897L467.569,812.397L462.673,817.625L459.526,819.142L457.952,820.576L456.99,823.611L453.93,828.628L451.745,835.121L452.269,837.356L452.357,837.693L453.143,845.197L452.881,847.137L449.909,849.203L438.718,853.039L435.745,854.683L429.013,861.26L428.663,862.778L428.926,865.013L429.975,866.277L428.838,867.669L427.527,870.156L425.603,869.987L414.5,869.987L408.467,870.788L405.32,870.62L403.921,870.03L402.347,869.06L401.822,867.795L402.697,865.856L402.172,864.717L400.511,864.76L398.762,865.308L398.413,866.446L398.5,867.289L399.2,868.47L399.549,869.945L398.85,871.21L395.353,871.379L391.331,872.559L386.435,873.065L382.5,873.908L380.664,872.812L382.5,872.264L385.036,872.559L387.834,871.674L387.222,870.62L383.287,869.271L378.828,870.072L376.38,871.716L371.047,871.547L364.49,872.77L363.441,874.035L363.616,876.438L364.927,876.986L366.151,878.082L364.927,879.094L363.791,879.558L356.884,880.696L350.501,885.418L347.791,886.008L345.43,888.074L345.168,889.845L344.469,890.899L342.895,890.983L339.573,890.013L335.201,889.971L332.141,890.73L316.142,898.403L310.371,901.439L303.814,907.679L292.798,914.677L286.94,918.851L285.891,919.947L284.929,919.989L283.093,920.875L283.88,921.591L285.104,921.676L284.58,924.079L282.306,925.765L277.935,930.108L276.973,929.813L278.372,927.536L276.186,927.452L273.039,926.608L271.727,927.536L272.514,929.813L271.29,930.74L269.192,930.867L267.181,930.614L265.083,928.969L266.044,931.921L270.503,932.679L272.427,933.354L273.126,934.492L269.629,939.805L266.656,940.521L266.394,941.238L267.968,941.238L268.842,942.714L267.793,948.658L266.394,949.754L265.52,949.796L264.646,950.808L265.87,952.748L267.006,954.139L266.831,956.879L266.394,959.156L266.394,961.348L267.88,965.606L268.405,969.991L269.017,971.551L269.367,973.322L268.405,974.966L268.93,977.622L268.054,980L0,980ZM243.313,318.407L245.586,318.534L248.821,318.07L250.919,316.931L253.367,316.721L255.728,316.847L263.771,318.112L268.58,318.491L270.329,318.871L272.077,319.461L273.301,320.093L273.651,321.443L272.427,323.593L271.553,325.827L270.766,328.989L270.154,329.664L269.104,329.495L269.716,332.32L269.542,333.458L269.017,334.554L267.706,336.831L265.782,339.74L265.17,340.33L263.684,341.342L262.46,342.649L262.722,343.872L263.334,345.094L262.635,346.612L260.274,348.847L258.875,349.395L257.651,349.648L256.427,349.395L254.416,347.16L254.154,348.931L253.629,350.702L252.93,351.714L250.22,351.587L248.733,350.617L246.285,349.563L245.848,352.472L244.275,354.454L242.788,355.086L240.428,355.508L239.029,356.351L236.406,355.677L234.045,354.37L232.646,354.243L231.597,355.297L226.089,355.508L223.554,356.604L221.98,356.267L219.707,354.074L219.27,352.641L217.958,349.69L216.734,346.148L215.86,342.986L216.559,340.204L218.046,340.33L219.794,340.71L220.144,340.541L220.231,339.656L219.882,338.897L217.084,339.023L215.248,337.379L214.986,334.849L215.335,329.622L215.51,328.525L216.822,327.008L217.171,325.701L216.909,324.267L217.434,321.696L218.57,319.503L223.117,316.678L228.275,315.667ZM376.818,874.878L377.604,875.553L376.206,875.468L374.632,876.058L372.184,876.564L371.222,875.595L373.32,874.246L374.107,873.234L374.632,873.445L375.331,874.161ZM268.667,954.055L268.23,954.35L266.656,951.314L269.716,948.405L270.766,949.586L269.979,951.904L269.104,953.507ZM349.365,893.007L349.365,894.272L348.403,893.639L345.693,894.145L344.731,893.175L348.403,889.086L349.102,889.676L349.627,890.435L350.064,891.489L349.627,892.164ZM367.9,384.261L365.452,386.622L366.239,383.882L365.889,381.984L366.151,380.509L367.812,379.075L368.337,378.865L368.162,380.593L368.249,381.141ZM507.612,630.94L506.738,631.446L506.563,629.928L509.098,627.946L509.448,625.67L510.759,626.724L511.109,627.904L511.109,628.41ZM503.765,640.088L502.978,641.48L502.017,641.269L501.579,640.341L500.88,639.414L501.23,638.655L501.929,638.233L503.678,638.318ZM358.545,344.884L356.971,346.022L356.534,346.654L355.222,346.191L355.485,345.516L355.835,345.6L356.272,343.619L358.457,343.872ZM240.602,306.349L241.652,307.614L238.154,312.673L236.318,313.432L234.22,313.559L231.51,312.041L227.313,312.167L226.002,311.788L225.914,309.596L227.663,307.235L231.16,307.361L237.193,305.464ZM227.051,265.791L224.603,266.887L223.204,266.466L221.893,263.557L222.33,261.154L224.078,260.353L225.477,260.521L226.002,260.859L227.226,264.779ZM218.395,316.046L211.751,320.81L209.565,319.25L209.04,318.323L209.478,317.437L209.39,317.058L210.09,315.414L213.849,314.065L215.685,313.854L218.046,314.275L218.483,315.414ZM247.772,315.582L241.389,316.341L238.417,315.119L239.116,314.107L241.302,312.505L243.925,311.324L246.373,310.818L248.821,311.451L249.52,312.842L249.345,314.191ZM223.903,309.469L223.466,313.053L219.095,311.535L219.445,307.867L221.543,306.855L223.291,304.916L223.903,302.555L223.991,299.309L224.69,298.718L225.215,298.507L225.739,298.718L226.002,303.609L226.177,306.56ZM230.548,303.314L227.925,304.115L227.488,303.356L227.488,300.32L228.188,298.634L231.51,298.17L231.86,297.664L232.821,297.369L233.433,298.423L233.346,300.152ZM189.806,347.666L187.183,348.13L190.505,342.059L193.478,339.234L193.565,333.627L196.713,328.652L199.686,326.586L203.795,325.996L206.068,329.031L203.27,337.674L202.483,337.716L198.724,342.27L194.527,345.432ZM271.004,980L271.553,979.182L272.777,978.297L273.651,979.519L273.532,980L271.004,980Z"/>
+        </g>
+        <rect x="0" y="0" width="760" height="46" fill="url(#edgeT)"/>
+        <rect x="0" y="934" width="760" height="46" fill="url(#edgeB)"/>
+        <text x="190.6" y="276.4" fill="#5b76a0" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1.5" >阿马帕州</text>
+<text x="149.3" y="422.1" fill="#5b76a0" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1.5" >帕拉州</text>
+<text x="343.6" y="434.3" fill="#5b76a0" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1.5" >马拉尼昂州</text>
+<text x="545.1" y="507.1" fill="#5b76a0" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1.5" >伯南布哥州</text>
+<text x="440.7" y="616.4" fill="#5b76a0" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1.5" >巴伊亚州</text>
+<text x="637" y="604.3" fill="#3d5a80" font-size="11" font-weight="700" text-anchor="middle" letter-spacing="1.5" font-style="italic" opacity="0.7">大西洋</text>
+
+        
+        <circle cx="244" cy="266.7" r="5" fill="none" stroke="#6f8199" stroke-width="1.5" stroke-dasharray="3 3"/>
+        <text x="244" y="252.7" fill="#7b8ca3" font-size="11" text-anchor="middle" font-weight="700">FZA-M-59区块</text>
+        <text x="244" y="265.7" fill="#5b76a0" font-size="9" text-anchor="middle" font-style="italic">勘探 · Petrobras</text>
+        <circle cx="323.3" cy="895.5" r="5" fill="none" stroke="#6f8199" stroke-width="1.5" />
+        <text x="323.3" y="911.5" fill="#7b8ca3" font-size="11" text-anchor="middle" font-weight="700">桑托斯</text>
+        
+        <circle cx="512.9" cy="403.4" r="5" fill="none" stroke="#6f8199" stroke-width="1.5" />
+        <text x="512.9" y="419.4" fill="#7b8ca3" font-size="11" text-anchor="middle" font-weight="700">佩塞姆</text>
+        
+        
+        <g class="mapnode port-node" data-anchor="section-amapa" tabindex="0">
+          <circle cx="205.6" cy="314.3" r="55" fill="url(#portglow)"/>
+          <circle cx="205.6" cy="314.3" r="6" class="pulse" fill="#C9A861" opacity=".5"/>
+          <circle cx="205.6" cy="314.3" r="6" fill="#C9A861"/>
+          <circle cx="205.6" cy="314.3" r="15" class="hit"/>
+          <circle class="ring" cx="205.6" cy="314.3" r="12" fill="none" stroke="#C9A861" stroke-width="1.5"/>
+          <text class="nodelabel" x="205.6" y="298.3" fill="#F2F5FA" font-family="Georgia" font-size="14.5" text-anchor="middle" font-weight="700">圣塔纳港</text>
+        </g>
+        <g class="mapnode port-node" data-anchor="section-para" tabindex="0">
+          <circle cx="268.1" cy="349.5" r="55" fill="url(#portglow)"/>
+          <circle cx="268.1" cy="349.5" r="6" class="pulse" fill="#C9A861" opacity=".5"/>
+          <circle cx="268.1" cy="349.5" r="6" fill="#C9A861"/>
+          <circle cx="268.1" cy="349.5" r="15" class="hit"/>
+          <circle class="ring" cx="268.1" cy="349.5" r="12" fill="none" stroke="#C9A861" stroke-width="1.5"/>
+          <text class="nodelabel" x="268.1" y="367.5" fill="#F2F5FA" font-family="Georgia" font-size="14.5" text-anchor="middle" font-weight="700">维拉多孔迪</text>
+        </g>
+        <g class="mapnode port-node" data-anchor="section-para" tabindex="0">
+          <circle cx="271" cy="348.2" r="55" fill="url(#portglow)"/>
+          <circle cx="271" cy="348.2" r="6" class="pulse" fill="#C9A861" opacity=".5"/>
+          <circle cx="271" cy="348.2" r="6" fill="#C9A861"/>
+          <circle cx="271" cy="348.2" r="15" class="hit"/>
+          <circle class="ring" cx="271" cy="348.2" r="12" fill="none" stroke="#C9A861" stroke-width="1.5"/>
+          <text class="nodelabel" x="271" y="332.2" fill="#F2F5FA" font-family="Georgia" font-size="14.5" text-anchor="middle" font-weight="700">贝伦</text>
+        </g>
+        <g class="mapnode port-node" data-anchor="section-suape" tabindex="0">
+          <circle cx="599.8" cy="516.6" r="55" fill="url(#portglow)"/>
+          <circle cx="599.8" cy="516.6" r="6" class="pulse" fill="#C9A861" opacity=".5"/>
+          <circle cx="599.8" cy="516.6" r="6" fill="#C9A861"/>
+          <circle cx="599.8" cy="516.6" r="15" class="hit"/>
+          <circle class="ring" cx="599.8" cy="516.6" r="12" fill="none" stroke="#C9A861" stroke-width="1.5"/>
+          <text class="nodelabel" x="599.8" y="500.6" fill="#F2F5FA" font-family="Georgia" font-size="14.5" text-anchor="middle" font-weight="700">苏阿佩</text>
+        </g>
+        <g class="mapnode port-node" data-anchor="section-bahia" tabindex="0">
+          <circle cx="513.3" cy="627.9" r="55" fill="url(#portglow)"/>
+          <circle cx="513.3" cy="627.9" r="6" class="pulse" fill="#C9A861" opacity=".5"/>
+          <circle cx="513.3" cy="627.9" r="6" fill="#C9A861"/>
+          <circle cx="513.3" cy="627.9" r="15" class="hit"/>
+          <circle class="ring" cx="513.3" cy="627.9" r="12" fill="none" stroke="#C9A861" stroke-width="1.5"/>
+          <text class="nodelabel" x="513.3" y="647.9" fill="#F2F5FA" font-family="Georgia" font-size="14.5" text-anchor="middle" font-weight="700">萨尔瓦多</text>
+        </g>
+        <g class="mapnode port-node" data-anchor="section-bahia" tabindex="0">
+          <circle cx="500.5" cy="672.1" r="55" fill="url(#portglow)"/>
+          <circle cx="500.5" cy="672.1" r="6" class="pulse" fill="#C9A861" opacity=".5"/>
+          <circle cx="500.5" cy="672.1" r="6" fill="#C9A861"/>
+          <circle cx="500.5" cy="672.1" r="15" class="hit"/>
+          <circle class="ring" cx="500.5" cy="672.1" r="12" fill="none" stroke="#C9A861" stroke-width="1.5"/>
+          <text class="nodelabel" x="500.5" y="690.1" fill="#F2F5FA" font-family="Georgia" font-size="14.5" text-anchor="middle" font-weight="700">南方港</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+
+
+
+<section id="amapa" class="portsec" style="--accent:var(--ap)">
+  <div class="wrap">
+    <div class="kick"><span class="num">04</span><span class="ln"></span><span class="eyebrow">阿马帕</span></div>
+    <h2 class="sh rv">今日是谷物港。明日，或许是石油前沿。</h2>
+    <p class="lead rv" style="margin-bottom:20px">阿马帕是本文件四个案例中，唯一一个具有"双重且在时间上彼此分离"的论证结构：一项已成型且仍在增长的散货业务（圣塔纳港），以及一处结果在今天字面意义上无人知晓的石油勘探前沿——连正在钻探的一方也不知道。</p>
+
+    <div class="lenses rv">
+      <div class="lenscard"><div class="lk">宏观</div><p>北弧节点；通往亚洲与欧洲市场的河海门户，无需依赖桑托斯。</p></div>
+      <div class="lenscard"><div class="lk">微观</div><p>2座栈桥，水深11.5米，内河航运强劲扩张（2025年+35.5%）。</p></div>
+      <div class="lenscard"><div class="lk">战略</div><p>当下入场成本低；并附带一份对尚不存在的油气前沿的期权。</p></div>
+      <div class="lenscard"><div class="lk">前瞻</div><p>若Morpho井证实储量，将需要一处目前尚不存在的海上作业支持基地。</p></div>
+      <div class="lenscard"><div class="lk">竞争情报</div><p>尚无任何全球海上基地运营商（Saipem、DOF、Edison Chouest）在该区域有已公开的布局。</p></div>
+    </div>
+
+    <span class="statuspill now"><span class="dot"></span>现状 · 圣塔纳港</span>
+    <div class="grid g3" style="margin-bottom:10px">
+      <div class="card" data-detail="ap_santana_op">
+        <h3>2025年吞吐359万吨</h3>
+        <p>较2024年+13.5%。大豆（62.5%）与玉米（31.7%）主导货种结构；全年靠泊68艘船舶。</p>
+        <div class="hint"><svg><use href="#i-arrow"/></svg>查看分析</div>
+      </div>
+      <div class="card" data-detail="ap_santana_hidrovia">
+        <h3>内河航道的增速超过海港</h3>
+        <p>2025年谷物驳船运量118万吨（+35.5%）。"北方通道"已在与经BR-163公路外运的马托格罗索货源争夺份额。</p>
+        <div class="hint"><svg><use href="#i-arrow"/></svg>查看分析</div>
+      </div>
+      <div class="card" data-detail="ap_santana_expansao">
+        <h3>两项租赁已签约</h3>
+        <p>MCP03（R$9000万，合同已签）及MCP01区域R$1.5亿改造。已有矿业公司表达矿石启运意向。</p>
+        <div class="hint"><svg><use href="#i-arrow"/></svg>查看分析</div>
+      </div>
+    </div>
+
+    <span class="statuspill future" style="margin-top:26px"><span class="dot"></span>未来 · 亚马逊河口（未经证实）</span>
+    <div class="grid g2">
+      <div class="card" data-detail="ap_morpho">
+        <h3>Morpho井仍在钻探中</h3>
+        <p>Ibama于2025年10月颁发许可；2026年1月钻井液泄漏导致作业中断；目前预计2026年8月底完钻——<b>晚于本文件成稿日期一个月</b>。尚无任何结果。</p>
+        <div class="hint"><svg><use href="#i-arrow"/></svg>查看分析</div>
+      </div>
+      <div class="card" data-detail="ap_reservas">
+        <h3>57亿桶是一项估算，而非储量</h3>
+        <p>EPE的这一潜力预测针对整个盆地，而非某一口井。若获证实，将使巴西已探明储量增加34%。这属于地质假设，而非产量事实。</p>
+        <div class="hint"><svg><use href="#i-arrow"/></svg>查看分析</div>
+      </div>
+    </div>
+
+    <div class="charts" style="margin-top:34px">
+      <div class="panel">
+        <h4>圣塔纳港：四年吞吐量</h4>
+        <div class="cap">单位：百万吨 · 年度总量</div>
+        <div class="bars">
+          <div class="barcol"><div class="bv">2.4</div><div class="bar" data-h="67"></div><div class="bl">2022</div></div>
+          <div class="barcol"><div class="bv">3.6</div><div class="bar" data-h="100"></div><div class="bl">2023</div></div>
+          <div class="barcol"><div class="bv">3.2</div><div class="bar" data-h="89"></div><div class="bl">2024</div></div>
+          <div class="barcol"><div class="bv">3.59</div><div class="bar" data-h="100"></div><div class="bl">2025</div></div>
+        </div>
+        <span class="delta">▲ 2025年+13.5% · 重回2023年水平</span>
+      </div>
+      <div class="panel" data-detail="ap_pauta">
+        <h4>集中于两种产品的货种结构</h4>
+        <div class="cap">2025年吞吐货物构成</div>
+        <div class="hbar-row"><div class="hn">大豆</div><div class="hbar-track"><div class="hbar-fill" data-w="100" style="background:linear-gradient(90deg,#8A6D3B,#C9A861)"></div></div><div class="hv">62.5%</div></div>
+        <div class="hbar-row"><div class="hn">玉米</div><div class="hbar-track"><div class="hbar-fill" data-w="51" style="background:linear-gradient(90deg,#8A6D3B,#C9A861)"></div></div><div class="hv">31.7%</div></div>
+        <div class="hbar-row"><div class="hn">其余货种</div><div class="hbar-track"><div class="hbar-fill" data-w="9" style="background:#3a4f6b"></div></div><div class="hv">5.8%</div></div>
+        <span class="delta warn">94.2%的收入依赖两种谷物——集中度风险</span>
+        <div class="hint"><svg><use href="#i-arrow"/></svg>查看分析</div>
+      </div>
+    </div>
+
+    <h3 style="font-size:19px;margin:38px 0 4px;color:#F2F5FA">开放项目管道 · 阿马帕</h3>
+    <p style="color:var(--mut);font-size:13.5px;margin-bottom:16px">进度条表示流程成熟度，而非工程完工百分比。</p>
+    <div class="pl">
+      <div class="plrow"><div class="nm">MCP03租赁<small>合同已签署</small></div><div class="track"><div class="fill" data-w="88"></div></div><div class="val">R$9000万<small>已签约</small></div></div>
+      <div class="plrow"><div class="nm">MCP01区域改造<small>方案架构中</small></div><div class="track"><div class="fill" data-w="42"></div></div><div class="val">R$1.5亿<small>规划中</small></div></div>
+      <div class="plrow"><div class="nm">进港道路铺装（新PAC）<small>联邦资金已拨付</small></div><div class="track"><div class="fill" data-w="70"></div></div><div class="val">R$1200万<small>已拨付</small></div></div>
+      <div class="plrow"><div class="nm">阿马帕出口加工区<small>法案仍在国会审议</small></div><div class="track"><div class="fill" data-w="18"></div></div><div class="val">暂无<small>未获批准</small></div></div>
+      <div class="plrow"><div class="nm">海上作业支持基地<small>取决于Morpho井结果</small></div><div class="track"><div class="fill" data-w="6"></div></div><div class="val">暂无<small>假设</small></div></div>
+    </div>
+  </div>
+</section>
+
+
+<section id="para" class="portsec light" style="--accent:var(--pa)">
+  <div class="wrap">
+    <div class="kick"><span class="num">05</span><span class="ln"></span><span class="eyebrow" style="color:var(--pa)">帕拉</span></div>
+    <h2 class="sh rv">这个州已占巴西港口体系的9%——却几乎无人留意</h2>
+    <p class="lead rv" style="margin-bottom:20px">帕拉不是一场押注。它是本文所析四者中体量最大的在运标的，并分化为两种截然不同的定位：维拉多孔迪，是散货与能源的引擎；而贝伦，则被COP30以真金白银的公共投资，改造为亚马逊地区的旅游与行政门户。</p>
+
+    <div class="lenses rv">
+      <div class="lenscard"><div class="lk">宏观</div><p>2025年吞吐1.277亿吨——占巴西货运总量的9%，占整个北部大区的77%。</p></div>
+      <div class="lenscard"><div class="lk">微观</div><p>维拉多孔迪：氧化铝、铝土矿、大豆、活牛；九个月靠泊596艘；港区内2座燃气电厂。</p></div>
+      <div class="lenscard"><div class="lk">战略</div><p>一州两种定位：工业大宗商品（巴尔卡雷纳）与城市旅游资产（贝伦）。</p></div>
+      <div class="lenscard"><div class="lk">前瞻</div><p>COP30遗产（R$40–70亿工程）需要一套超越邮轮旅游的变现方案。</p></div>
+      <div class="lenscard"><div class="lk">竞争情报</div><p>专用码头（TUP）已占新增产能的多数——竞争性模式已然到来。</p></div>
+    </div>
+
+    <span class="statuspill now"><span class="dot"></span>维拉多孔迪 · 巴尔卡雷纳</span>
+    <div class="grid g3" style="margin-bottom:10px">
+      <div class="card fitcard" data-detail="pa_viladoconde">
+        <h3>四十年过去，它仍是北部大区的引擎</h3>
+        <p>2025年九个月吞吐1530万吨（占帕拉州码头公司管辖总量的47%）。巴西最大的活牛出口港。</p>
+        <div class="hint"><svg><use href="#i-arrow"/></svg>查看分析</div>
+      </div>
+      <div class="card fitcard" data-detail="pa_concessoes">
+        <h3>两项联邦特许经营正在推进</h3>
+        <p>VDC29（植物性散货，R$7.16亿，绿地项目，700万吨/年）与VDC04（矿产散货，R$1300万）——属帕拉与阿马帕两州5个专用码头组合的一部分。</p>
+        <div class="hint"><svg><use href="#i-arrow"/></svg>查看分析</div>
+      </div>
+      <div class="card fitcard" data-detail="pa_energia">
+        <h3>一个新兴的能源枢纽</h3>
+        <p>两座天然气热电厂（Celba）已接入国家互联电网——天然气正是经由该港本身进入帕拉州。</p>
+        <div class="hint"><svg><use href="#i-arrow"/></svg>查看分析</div>
+      </div>
+    </div>
+
+    <span class="statuspill future" style="margin-top:26px"><span class="dot"></span>贝伦 · COP30遗产</span>
+    <div class="grid g2">
+      <div class="card fitcard" data-detail="pa_cop30">
+        <h3>R$40至70亿基础设施，已经交付</h3>
+        <p>奥特罗港（R$2.6亿，重启以接靠远洋邮轮）、未来港II、瓜雅拉湾疏浚。COP30已于2025年11月闭幕——留下的遗产是永久性资产。</p>
+        <div class="hint"><svg><use href="#i-arrow"/></svg>查看分析</div>
+      </div>
+      <div class="card fitcard" data-detail="pa_cruzeiros">
+        <h3>贝伦押注于成为邮轮航线目的地</h3>
+        <p>接靠大型远洋邮轮的设施已经就绪；当前的挑战，是把一次性活动转化为常态化航季。</p>
+        <div class="hint"><svg><use href="#i-arrow"/></svg>查看分析</div>
+      </div>
+    </div>
+
+    <div class="charts" style="margin-top:34px">
+      <div class="panel">
+        <h4>帕拉在全国体系中的分量</h4>
+        <div class="cap">2025年吞吐量 · 单位：百万吨</div>
+        <div class="bars">
+          <div class="barcol muted"><div class="bv">1,400</div><div class="bar muted" data-h="100"></div><div class="bl">巴西<br>合计</div></div>
+          <div class="barcol"><div class="bv">127.7</div><div class="bar" data-h="30"></div><div class="bl">帕拉<br>占全国9%</div></div>
+          <div class="barcol"><div class="bv">42.9</div><div class="bar" data-h="14"></div><div class="bl">巴伊亚<br>对照</div></div>
+          <div class="barcol"><div class="bv">24.2</div><div class="bar" data-h="9"></div><div class="bl">苏阿佩<br>对照</div></div>
+        </div>
+        <span class="delta">帕拉州占北部大区全部货运量的77%</span>
+      </div>
+      <div class="panel" data-detail="pa_concentracao">
+        <h4>维拉多孔迪在CDP体系中的位置</h4>
+        <div class="cap">占帕拉州码头公司管辖货量比重 · 2025年1–9月</div>
+        <div class="hbar-row"><div class="hn">维拉多孔迪</div><div class="hbar-track"><div class="hbar-fill" data-w="100" style="background:linear-gradient(90deg,#3a7a5c,#7fc9a3)"></div></div><div class="hv">47%</div></div>
+        <div class="hbar-row"><div class="hn">其余码头</div><div class="hbar-track"><div class="hbar-fill" data-w="53" style="background:#3a4f6b"></div></div><div class="hv">53%</div></div>
+        <div class="leg" style="margin-top:16px">
+          <div><span class="sw" style="background:#7fc9a3"></span>九个月1530万吨 · 靠泊596艘船舶</div>
+          <div><span class="sw" style="background:#3a4f6b"></span>巴西最大的活牛出口港</div>
+        </div>
+        <div class="hint"><svg><use href="#i-arrow"/></svg>查看分析</div>
+      </div>
+    </div>
+
+    <h3 style="font-size:19px;margin:38px 0 4px;color:var(--navy)">开放项目管道 · 帕拉</h3>
+    <p style="color:#5a6373;font-size:13.5px;margin-bottom:16px">进度条表示流程成熟度，而非工程完工百分比。</p>
+    <div class="pl">
+      <div class="plrow"><div class="nm">VDC29码头<small>植物性散货 · 绿地项目 · 700万吨/年</small></div><div class="track"><div class="fill" data-w="55"></div></div><div class="val">R$7.16亿<small>招标中</small></div></div>
+      <div class="plrow"><div class="nm">VDC04码头<small>矿产散货 · 10年租赁期</small></div><div class="track"><div class="fill" data-w="45"></div></div><div class="val">R$1300万<small>2026年第4季度</small></div></div>
+      <div class="plrow"><div class="nm">COP30港口遗产<small>奥特罗＋未来港II · 已交付</small></div><div class="track"><div class="fill" data-w="95"></div></div><div class="val">R$2.6亿<small>已完成</small></div></div>
+      <div class="plrow"><div class="nm">常态化邮轮航季<small>设施已就绪，合同待签</small></div><div class="track"><div class="fill" data-w="22"></div></div><div class="val">暂无<small>推断</small></div></div>
+    </div>
+  </div>
+</section>
+
+
+<section id="suape" class="portsec" style="--accent:var(--pe)">
+  <div class="wrap">
+    <div class="kick"><span class="num">06</span><span class="ln"></span><span class="eyebrow">苏阿佩 · 伯南布哥</span></div>
+    <h2 class="sh rv">四者之中，唯一一个全球运营商已经入场的港口</h2>
+    <p class="lead rv" style="margin-bottom:20px">苏阿佩是本文件中最成熟的案例：巴西第四大公共港口，自有炼油厂，且APM码头公司（马士基集团）正在此建设其拉丁美洲首个100%电气化码头。这里的问题不是"全球运营商会不会进来"——而是留给下一家的还剩什么。</p>
+
+    <div class="lenses rv">
+      <div class="lenscard"><div class="lk">宏观</div><p>距累西腓40公里；公共港口货运量全国第4位，一年多时间内自第6位升至此。</p></div>
+      <div class="lenscard"><div class="lk">微观</div><p>2026年上半年1370万吨（+25.6%）；液体散货（阿布雷乌-利马炼油厂）已占总量66.6%。</p></div>
+      <div class="lenscard"><div class="lk">战略</div><p>一体化工业综合体——炼油、整车基地（Stellantis）、船厂——其余三者无一具备。</p></div>
+      <div class="lenscard"><div class="lk">前瞻</div><p>港区管理方已在招引绿氢，以降低对化石燃料的依赖。</p></div>
+      <div class="lenscard"><div class="lk">竞争情报</div><p>APM码头公司（马士基）已押下R$16亿。问题在于：谁来接手固体散货与后方港区物流。</p></div>
+    </div>
+
+    <div class="grid g3">
+      <div class="card" data-detail="pe_volume">
+        <h3>2025年吞吐2420万吨——且仍在加速</h3>
+        <p>2026年上半年：1370万吨（同比+25.6%）。液体散货+40.1%；固体散货+39%；戈亚纳基地汽车33,779辆。</p>
+        <div class="hint"><svg><use href="#i-arrow"/></svg>查看分析</div>
+      </div>
+      <div class="card" data-detail="pe_apm">
+        <h3>R$16亿：APM在拉美的首个100%电气化码头</h3>
+        <p>集装箱产能+50%，初期40万TEU/年，预计2026年年中投运。施工阶段500个直接岗位。</p>
+        <div class="hint"><svg><use href="#i-arrow"/></svg>查看分析</div>
+      </div>
+      <div class="card" data-detail="pe_dragagem">
+        <h3>至2030年R$18亿基础设施投入</h3>
+        <p>内航道疏浚至16.2米（Van Oord/Jan De Nul联营体）；Movecta将后方堆场由9.6万平方米扩至18万平方米。</p>
+        <div class="hint"><svg><use href="#i-arrow"/></svg>查看分析</div>
+      </div>
+    </div>
+
+    <div class="charts" style="margin-top:34px">
+      <div class="panel">
+        <h4>2026年上半年货种构成</h4>
+        <div class="cap">按货类划分 · 单位：百万吨 · 合计13.73</div>
+        <div class="bars">
+          <div class="barcol"><div class="bv">9.14</div><div class="bar" data-h="100"></div><div class="bl">液体<br>散货</div></div>
+          <div class="barcol"><div class="bv">3.79</div><div class="bar" data-h="41"></div><div class="bl">集装箱<br>＋杂货</div></div>
+          <div class="barcol"><div class="bv">0.80</div><div class="bar" data-h="9"></div><div class="bl">固体<br>散货</div></div>
+        </div>
+        <span class="delta warn">66.6%的货量来自液体散货——炼油厂主导了整个结构</span>
+      </div>
+      <div class="panel" data-detail="pe_crescimento">
+        <h4>增长来自何处</h4>
+        <div class="cap">2026年上半年较2025年同期变动</div>
+        <div class="hbar-row"><div class="hn">液体散货</div><div class="hbar-track"><div class="hbar-fill" data-w="100" style="background:linear-gradient(90deg,#8A6D3B,#C9A861)"></div></div><div class="hv">+40.1%</div></div>
+        <div class="hbar-row"><div class="hn">固体散货</div><div class="hbar-track"><div class="hbar-fill" data-w="97" style="background:linear-gradient(90deg,#8A6D3B,#C9A861)"></div></div><div class="hv">+39.0%</div></div>
+        <div class="hbar-row"><div class="hn">港口合计</div><div class="hbar-track"><div class="hbar-fill" data-w="64" style="background:linear-gradient(90deg,#8A6D3B,#C9A861)"></div></div><div class="hv">+25.6%</div></div>
+        <div class="hbar-row"><div class="hn">集装箱（TEU）</div><div class="hbar-track"><div class="hbar-fill" data-w="4" style="background:#3a4f6b"></div></div><div class="hv">持平</div></div>
+        <span class="delta warn">集装箱恰恰是停滞的板块——而APM正把R$16亿押在这里</span>
+        <div class="hint"><svg><use href="#i-arrow"/></svg>查看分析</div>
+      </div>
+    </div>
+
+    <h3 style="font-size:19px;margin:38px 0 4px;color:#F2F5FA">开放项目管道 · 苏阿佩</h3>
+    <p style="color:var(--mut);font-size:13.5px;margin-bottom:16px">进度条表示流程成熟度，而非工程完工百分比。</p>
+    <div class="pl">
+      <div class="plrow"><div class="nm">APM集装箱码头<small>建设中 · 2026年年中投运</small></div><div class="track"><div class="fill" data-w="90"></div></div><div class="val">R$16亿<small>施工中</small></div></div>
+      <div class="plrow"><div class="nm">内航道疏浚至16.2米<small>Van Oord / Jan De Nul联营体</small></div><div class="track"><div class="fill" data-w="72"></div></div><div class="val">约R$2亿<small>已签约</small></div></div>
+      <div class="plrow"><div class="nm">Movecta后方港区扩建<small>由9.6万平方米至18万平方米</small></div><div class="track"><div class="fill" data-w="65"></div></div><div class="val">R$1亿以上<small>执行中</small></div></div>
+      <div class="plrow"><div class="nm">至2030年基础设施规划<small>港区综合项目储备</small></div><div class="track"><div class="fill" data-w="35"></div></div><div class="val">R$18亿<small>规划中</small></div></div>
+      <div class="plrow"><div class="nm">绿氢工厂<small>管理方已公开表示招引</small></div><div class="track"><div class="fill" data-w="14"></div></div><div class="val">暂无<small>招引阶段</small></div></div>
+    </div>
+  </div>
+</section>
+
+
+<section id="bahia" class="portsec light" style="--accent:var(--ba)">
+  <div class="wrap">
+    <div class="kick"><span class="num">07</span><span class="ln"></span><span class="eyebrow" style="color:var(--ba)">巴伊亚</span></div>
+    <h2 class="sh rv">一个已经存在的港口，和一个刚刚解锁的R$66亿港口</h2>
+    <p class="lead rv" style="margin-bottom:20px">巴伊亚呈现出与阿马帕相同的双重格局，但所处阶段远为靠前：萨尔瓦多是成熟运营，其集装箱效率位居全球前列；位于伊列乌斯的南方港，则是四者中融资推进最远的绿地项目——已于2026年7月最后一周获商船队基金批准。</p>
+
+    <div class="lenses rv">
+      <div class="lenscard"><div class="lk">宏观</div><p>东北地区第二大港口体系（2025年4290万吨）；连接中西部与大西洋的新走廊。</p></div>
+      <div class="lenscard"><div class="lk">微观</div><p>萨尔瓦多：56万TEU，800米岸线，水深16米；南方港：15–18米，矿石＋谷物＋纸浆。</p></div>
+      <div class="lenscard"><div class="lk">战略</div><p>FIOL铁路（1,527公里）重绘中西部物流版图——巴伊亚由边缘地带转为出海口岸。</p></div>
+      <div class="lenscard"><div class="lk">前瞻</div><p>卢拉总统承诺FIOL第1标段于2026年12月交付；全线贯通则要到2031年。</p></div>
+      <div class="lenscard"><div class="lk">竞争情报</div><p>葡萄牙Mota-Engil正洽购Bamin——战略买家的身份已经明确。</p></div>
+    </div>
+
+    <span class="statuspill now"><span class="dot"></span>现状 · 萨尔瓦多港</span>
+    <div class="grid g3" style="margin-bottom:10px">
+      <div class="card fitcard" data-detail="ba_salvador">
+        <h3>56万TEU，全球效率领先的码头之一</h3>
+        <p>占该区域外贸集装箱量的45.5%。邻近卡马萨里石化基地（40公里）与BR-324公路。</p>
+        <div class="hint"><svg><use href="#i-arrow"/></svg>查看分析</div>
+      </div>
+      <div class="card fitcard" data-detail="ba_cruzeiros">
+        <h3>同时也是一扇海上旅游门户</h3>
+        <p>2024/25航季旅客逾20万人次；2025/26航季预计靠泊58艘次。小麦、纸浆与水果构成其余货种。</p>
+        <div class="hint"><svg><use href="#i-arrow"/></svg>查看分析</div>
+      </div>
+      <div class="card fitcard" data-detail="ba_sistemaba">
+        <h3>一个集中于少数私营码头的体系</h3>
+        <p>4个码头占全州吞吐量的94%（马德雷德德乌斯、科特吉佩、阿拉图、萨尔瓦多）——该模式已以私营为主导。</p>
+        <div class="hint"><svg><use href="#i-arrow"/></svg>查看分析</div>
+      </div>
+    </div>
+
+    <span class="statuspill future" style="margin-top:26px"><span class="dot"></span>未来 · 南方港＋FIOL铁路</span>
+    <div class="grid g2">
+      <div class="card fitcard" data-detail="ba_portosul">
+        <h3>商船队基金批准R$65.9亿</h3>
+        <p>南方港专用码头，由巴伊亚矿业公司（Bamin）运营，与FIOL铁路衔接。铁矿石、谷物与纸浆；水深15至18米。</p>
+        <div class="hint"><svg><use href="#i-arrow"/></svg>查看分析</div>
+      </div>
+      <div class="card fitcard" data-detail="ba_fiol">
+        <h3>1,527公里分3个标段，推进速度截然不同</h3>
+        <p>第1标段（伊列乌斯–卡埃蒂特）：工程待重启。第2标段：推进中。第3标段：连施工许可都尚未取得。</p>
+        <div class="hint"><svg><use href="#i-arrow"/></svg>查看分析</div>
+      </div>
+    </div>
+
+    <div class="charts" style="margin-top:34px">
+      <div class="panel">
+        <h4>四个码头占据巴伊亚94%的货量</h4>
+        <div class="cap">占全州吞吐量比重 · 2025年</div>
+        <div class="hbar-row"><div class="hn">马德雷德德乌斯</div><div class="hbar-track"><div class="hbar-fill" data-w="100" style="background:linear-gradient(90deg,#8a5f4f,#c98f7f)"></div></div><div class="hv">49.5%</div></div>
+        <div class="hbar-row"><div class="hn">科特吉佩码头</div><div class="hbar-track"><div class="hbar-fill" data-w="35" style="background:linear-gradient(90deg,#8a5f4f,#c98f7f)"></div></div><div class="hv">17.4%</div></div>
+        <div class="hbar-row"><div class="hn">阿拉图港</div><div class="hbar-track"><div class="hbar-fill" data-w="27" style="background:linear-gradient(90deg,#8a5f4f,#c98f7f)"></div></div><div class="hv">13.2%</div></div>
+        <div class="hbar-row"><div class="hn">萨尔瓦多港</div><div class="hbar-track"><div class="hbar-fill" data-w="26" style="background:linear-gradient(90deg,#8a5f4f,#c98f7f)"></div></div><div class="hv">12.7%</div></div>
+        <div class="hbar-row"><div class="hn">其余</div><div class="hbar-track"><div class="hbar-fill" data-w="15" style="background:#3a4f6b"></div></div><div class="hv">7.2%</div></div>
+        <span class="delta warn">结构已以私营为主导——可用的公共空间有限</span>
+      </div>
+      <div class="panel" data-detail="ba_variacao">
+        <h4>2025年是内部分化之年</h4>
+        <div class="cap">各码头较2024年变动 · 全州合计回落1%</div>
+        <div class="hbar-row"><div class="hn">恩塞阿达码头</div><div class="hbar-track"><div class="hbar-fill" data-w="100" style="background:linear-gradient(90deg,#3a7a5c,#7fc9a3)"></div></div><div class="hv">+44.0%</div></div>
+        <div class="hbar-row"><div class="hn">科特吉佩码头</div><div class="hbar-track"><div class="hbar-fill" data-w="63" style="background:linear-gradient(90deg,#3a7a5c,#7fc9a3)"></div></div><div class="hv">+27.8%</div></div>
+        <div class="hbar-row"><div class="hn">伊列乌斯港</div><div class="hbar-track"><div class="hbar-fill" data-w="16" style="background:#8a5f4f"></div></div><div class="hv">−7.1%</div></div>
+        <div class="hbar-row"><div class="hn">萨尔瓦多港</div><div class="hbar-track"><div class="hbar-fill" data-w="20" style="background:#8a5f4f"></div></div><div class="hv">−8.8%</div></div>
+        <div class="hbar-row"><div class="hn">阿拉图港</div><div class="hbar-track"><div class="hbar-fill" data-w="30" style="background:#8a5f4f"></div></div><div class="hv">−13.3%</div></div>
+        <span class="delta warn">公共港口下滑，私营码头增长——这对进入模式具有决定性意义</span>
+        <div class="hint"><svg><use href="#i-arrow"/></svg>查看分析</div>
+      </div>
+    </div>
+
+    <h3 style="font-size:19px;margin:38px 0 4px;color:var(--navy)">开放项目管道 · 巴伊亚</h3>
+    <p style="color:#5a6373;font-size:13.5px;margin-bottom:16px">进度条表示流程成熟度，而非工程完工百分比。</p>
+    <div class="pl">
+      <div class="plrow"><div class="nm">南方港专用码头<small>2026年7月获商船队基金批准融资</small></div><div class="track"><div class="fill" data-w="62"></div></div><div class="val">R$65.9亿<small>已获融资</small></div></div>
+      <div class="plrow"><div class="nm">FIOL第1标段 · 伊列乌斯–卡埃蒂特<small>537公里 · 拟由私营联营体重启</small></div><div class="track"><div class="fill" data-w="45"></div></div><div class="val">R$70亿<small>新PAC计划</small></div></div>
+      <div class="plrow"><div class="nm">FIOL第2标段 · 卡埃蒂特–巴雷拉斯<small>联邦负责 · 2025年重新招标</small></div><div class="track"><div class="fill" data-w="30"></div></div><div class="val">暂无<small>施工中</small></div></div>
+      <div class="plrow"><div class="nm">FIOL第3标段 · 巴雷拉斯–菲格罗波利斯<small>无施工许可</small></div><div class="track"><div class="fill" data-w="8"></div></div><div class="val">暂无<small>尚未开工</small></div></div>
+      <div class="plrow"><div class="nm">Bamin控制权转让<small>与Mota-Engil集团洽商中</small></div><div class="track"><div class="fill" data-w="50"></div></div><div class="val">暂无<small>洽商中</small></div></div>
+    </div>
+  </div>
+</section>
+
+
+<section id="ci-global">
+  <div class="wrap">
+    <div class="kick"><span class="num">08</span><span class="ln"></span><span class="eyebrow">竞争情报</span></div>
+    <h2 class="sh rv">谁已在周边盘桓——以及各类运营商会买下什么</h2>
+    <p class="lead rv" style="margin-bottom:26px">所分析的四个标的，今日均无已公布的全球运营商。但有能力买下它们的资本，早已活跃于巴西的其他港口，且其意愿有据可查。</p>
+
+    <div class="grid g3">
+      <div class="card" data-detail="ci_china">
+        <h3>招商局港口 ＋ 中远海运</h3>
+        <p>两家均已正式竞逐桑托斯10号码头——巴西港口史上最大规模租赁。对维拉多孔迪（散货）与南方港（矿石／纸浆）而言，是天然的适配画像。</p>
+        <div class="hint"><svg><use href="#i-arrow"/></svg>查看分析</div>
+      </div>
+      <div class="card" data-detail="ci_maersk">
+        <h3>APM码头公司 / 马士基</h3>
+        <p>已在苏阿佩投入R$16亿——这不是假设，而是在建工程。其模块化扩张画像意味着：在东北部再落一子，与其自身的网络逻辑相自洽。</p>
+        <div class="hint"><svg><use href="#i-arrow"/></svg>查看分析</div>
+      </div>
+      <div class="card" data-detail="ci_dpworld">
+        <h3>DP World（迪拜环球港务）</h3>
+        <p>已在桑托斯运营，并点名福塔莱萨（2027年）与马瑙斯（2026年）为下一批落点。阿马帕与帕拉同处北部轴线，契合该公司自己宣示的地理逻辑。</p>
+        <div class="hint"><svg><use href="#i-arrow"/></svg>查看分析</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="matriz" class="light">
+  <div class="wrap">
+    <div class="kick"><span class="num">09</span><span class="ln"></span><span class="eyebrow" style="color:var(--golddim)">竞争情报</span></div>
+    <h2 class="sh rv">匹配矩阵：哪家运营商买下哪个标的</h2>
+    <p class="lead rv" style="margin-bottom:26px">解读这四个标的时最常见的错误，是去寻找一个单一买家。它们各有不同的货种结构——因而也各有不同的天然买家。"信号状态"一栏，用以区分何为有据可查的事实，何为Strategos的分析判读。</p>
+
+    <div style="overflow-x:auto">
+    <table class="cmptable">
+      <tr><th>运营商／集团</th><th>主导画像</th><th>最契合标的</th><th>逻辑依据</th><th>信号状态</th></tr>
+      <tr>
+        <td class="hd">APM Terminals<span class="sub">A.P. Moller–Maersk</span></td>
+        <td>集装箱 · 网络逻辑</td>
+        <td>苏阿佩（已入场）</td>
+        <td>R$16亿在建；集团在拉美的首个100%电气化码头</td>
+        <td><span class="tag fato">事实</span></td>
+      </tr>
+      <tr>
+        <td class="hd">Mota-Engil<span class="sub">Portugal</span></td>
+        <td>基础设施＋矿业</td>
+        <td>Porto Sul + FIOL</td>
+        <td>正就取得Bamin控制权进行洽商</td>
+        <td><span class="tag fato">事实</span></td>
+      </tr>
+      <tr>
+        <td class="hd">China Merchants Port<br>Cosco Shipping</td>
+        <td>散货＋集装箱 · 国有资本</td>
+        <td>维拉多孔迪 · 南方港</td>
+        <td>两家均在竞逐桑托斯10号码头；对巴西资产的意愿已有展现</td>
+        <td><span class="tag inf">推断</span></td>
+      </tr>
+      <tr>
+        <td class="hd">DP World<span class="sub">迪拜环球港务</span></td>
+        <td>集装箱＋经济区</td>
+        <td>圣塔纳 · 贝伦</td>
+        <td>已在桑托斯运营，并点名马瑙斯（2026）与福塔莱萨（2027）——同处北弧轴线</td>
+        <td><span class="tag inf">推断</span></td>
+      </tr>
+      <tr>
+        <td class="hd">农产品贸易商<span class="sub">中粮 · 邦吉 · 嘉吉</span></td>
+        <td>农业散货 · 纵向一体化</td>
+        <td>圣塔纳 · VDC29</td>
+        <td>纯大豆／玉米结构；中粮已在桑托斯运营中国境外最大的农业码头</td>
+        <td><span class="tag inf">推断</span></td>
+      </tr>
+      <tr>
+        <td class="hd">PSA国际港务<span class="sub">新加坡</span></td>
+        <td>纯集装箱 · 全球最大</td>
+        <td>苏阿佩（二期）</td>
+        <td>全球最大运营商，但在巴西尚无实质布局；四者中唯一具备集装箱体量者</td>
+        <td><span class="tag hip">假设</span></td>
+      </tr>
+      <tr>
+        <td class="hd">海上作业运营商<span class="sub">Saipem · DOF · Edison Chouest</span></td>
+        <td>勘探作业支持基地</td>
+        <td>阿马帕（有条件）</td>
+        <td>仅当亚马逊河口勘探作业证实具备商业储量时才会成立</td>
+        <td><span class="tag hip">假设</span></td>
+      </tr>
+    </table>
+    </div>
+  </div>
+</section>
+
+<section id="incentivos">
+  <div class="wrap">
+    <div class="kick"><span class="num">10</span><span class="ln"></span><span class="eyebrow">激励结构</span></div>
+    <h2 class="sh rv">四个州里什么能压低资本与运营支出——以及什么即将改变</h2>
+    <p class="lead rv" style="margin-bottom:26px">四个州均被区域性激励制度全覆盖：阿马帕与帕拉由SUDAM覆盖，伯南布哥与巴伊亚由SUDENE覆盖。叠加Reporto税制与商船队基金，共同构成一套有分量的风险缓释结构——但其有效期已然在望。</p>
+
+    <div class="inc">
+      <div class="incard" data-detail="inc_sudam"><div class="k">75%</div><div class="l">企业所得税减免，为期10年 · SUDAM（阿马帕、帕拉）与SUDENE（伯南布哥、巴伊亚）</div><div class="hint"><svg><use href="#i-arrow"/></svg>查看</div></div>
+      <div class="incard" data-detail="inc_reporto"><div class="k">Reporto</div><div class="l">购置港口机械与设备时暂免征收联邦税</div><div class="hint"><svg><use href="#i-arrow"/></svg>查看</div></div>
+      <div class="incard" data-detail="inc_fmm"><div class="k">FMM</div><div class="l">长期融资 · 已批予南方港R$65.9亿</div><div class="hint"><svg><use href="#i-arrow"/></svg>查看</div></div>
+      <div class="incard" data-detail="inc_reinvest"><div class="k">30%</div><div class="l">经东北银行／亚马逊银行办理的再投资存款</div><div class="hint"><svg><use href="#i-arrow"/></svg>查看</div></div>
+      <div class="incard" data-detail="inc_zpe"><div class="k">出口加工区</div><div class="l">制度可用——但阿马帕的园区仍是一项法案，而非现实</div><div class="hint"><svg><use href="#i-arrow"/></svg>查看</div></div>
+    </div>
+
+    <div class="card" style="margin-top:26px;border-color:var(--golddim)" data-detail="inc_reforma">
+      <div class="modal-tags" style="margin-bottom:10px"><span class="tag fato">事实</span><span class="tag inf">推断</span></div>
+      <h3 style="font-size:19px;margin-bottom:8px">时间表警示：财税窗口正在关闭</h3>
+      <p style="font-size:14px">2026年是巴西税制改革的试运行年——CBS按0.9%、IBS按0.1%标示，但暂不实际缴纳。真正的税单将在2027年到来。第224/2025号补充法已将联邦激励一次性线性削减10%，Reporto税制于2028年12月31日到期，SUDAM／SUDENE的申报也须在2028年12月31日前完成。一项在2029年作出的投资决策，所面对的财税格局将与当下有实质性差别。</p>
+      <div class="hint"><svg><use href="#i-arrow"/></svg>查看完整分析</div>
+    </div>
+  </div>
+</section>
+
+<section id="riscos" class="light">
+  <div class="wrap">
+    <div class="kick"><span class="num">11</span><span class="ln"></span><span class="eyebrow" style="color:var(--golddim)">风险登记册</span></div>
+    <h2 class="sh rv">什么可能让各项论证归于失败</h2>
+    <p class="lead rv" style="margin-bottom:26px">一份只呈现机会的情报文件，不是情报——而是推广材料。以下按暴露程度排序，由最关键者至结构性者。R0是前置条件：在其未获解决之前，不应就阿马帕的石油方向作出任何决策。</p>
+
+    <div style="overflow-x:auto">
+    <table class="cmptable">
+      <tr><th>编号</th><th>风险</th><th>受影响标的</th><th>性质</th><th>缓释／判读</th></tr>
+      <tr>
+        <td class="hd" style="color:#b5563f">R0</td>
+        <td>Morpho井结果未知<span class="sub">作业已累积延期，并已记录一起环境事故</span></td>
+        <td>阿马帕（石油方向）</td>
+        <td><span class="tag hip">假设</span></td>
+        <td>绝对的前置条件。预计2026年8月底完钻——在此之前就油气所作的任何架构安排，都是投机而非论证。</td>
+      </tr>
+      <tr>
+        <td class="hd" style="color:#b5563f">R1</td>
+        <td>环境许可制度正处于全面转轨<span class="sub">第15,190/2025号法自2026年2月生效；63项否决中有52项被国会推翻</span></td>
+        <td>四者全部</td>
+        <td><span class="tag fato">事实</span></td>
+        <td>新的许可类别尚无成型判例。首批周期内很可能出现诉讼——任何时间表都应预留冗余。</td>
+      </tr>
+      <tr>
+        <td class="hd" style="color:#b5563f">R2</td>
+        <td>FIOL第3标段连施工许可都尚未取得<span class="sub">完整铁路要到2031年前后</span></td>
+        <td>巴伊亚（南方港）</td>
+        <td><span class="tag fato">事实</span></td>
+        <td>港口可能先于为其供货的铁路建成。收入模型应仅以第1、2标段投运为基础；第3标段应视为期权，而非前提。</td>
+      </tr>
+      <tr>
+        <td class="hd" style="color:#8A6D3B">R3</td>
+        <td>Reporto到期与税制改革到来<span class="sub">Reporto于2028年到期；IBS/CBS实际征收自2027年起</span></td>
+        <td>四者全部</td>
+        <td><span class="tag fato">事实</span></td>
+        <td>应将合格资本品的采购与SUDAM／SUDENE的申报提前至现行窗口期之内。</td>
+      </tr>
+      <tr>
+        <td class="hd" style="color:#8A6D3B">R4</td>
+        <td>货种集中度极高<span class="sub">阿马帕：94.2%集中于两种谷物 · 巴伊亚：49.5%集中于单一码头</span></td>
+        <td>阿马帕 · 巴伊亚</td>
+        <td><span class="tag fato">事实</span></td>
+        <td>直接暴露于收成周期与单一大宗商品价格。货种多元化应作为项目前提，而非期待中的结果。</td>
+      </tr>
+      <tr>
+        <td class="hd" style="color:#8A6D3B">R5</td>
+        <td>执行取决于一项进行中的股权交易<span class="sub">Bamin控制权正与Mota-Engil洽商</span></td>
+        <td>巴伊亚（南方港＋FIOL）</td>
+        <td><span class="tag inf">推断</span></td>
+        <td>融资已获批准，但执行主体可能变更。在将工程时间表视为确定之前，应跟踪该交易的交割。</td>
+      </tr>
+      <tr>
+        <td class="hd" style="color:#3E6E8E">R6</td>
+        <td>依赖单一锚定客户<span class="sub">苏阿佩：66.6%的货量来自阿布雷乌-利马炼油厂</span></td>
+        <td>苏阿佩</td>
+        <td><span class="tag fato">事实</span></td>
+        <td>因属成熟且收入结构多元的资产，风险相对较低，但在任何液体散货敏感性建模中都不可忽略。</td>
+      </tr>
+      <tr>
+        <td class="hd" style="color:#3E6E8E">R7</td>
+        <td>COP30遗产缺乏常态化变现方案<span class="sub">基础设施已交付，航季合同尚未签署</span></td>
+        <td>帕拉（贝伦）</td>
+        <td><span class="tag inf">推断</span></td>
+        <td>实体资产已经存在且已付清。风险在于闲置，而非资本支出——这实质性降低了进入者的暴露。</td>
+      </tr>
+    </table>
+    </div>
+  </div>
+</section>
+
+<section id="sintese" class="light">
+  <div class="wrap">
+    <div class="kick"><span class="num">12</span><span class="ln"></span><span class="eyebrow" style="color:var(--golddim)">比较综述</span></div>
+    <h2 class="sh rv">四个标的，并列对照</h2>
+    <p class="lead rv" style="margin-bottom:26px">它们彼此并不竞争——各自回应的是一套在货种、周期与风险上都不相同的论证。</p>
+
+    <div style="overflow-x:auto">
+    <table class="cmptable">
+      <tr><th>标的</th><th>阶段</th><th>2025年吞吐量</th><th>主导定位</th><th>决定性触发点</th><th>触发时点</th></tr>
+      <tr>
+        <td class="hd">阿马帕<span class="sub">圣塔纳＋亚马逊河口</span></td>
+        <td>在运营＋勘探中</td>
+        <td>359万吨</td>
+        <td>今日为谷物；油气仍属假设</td>
+        <td>Morpho井结果</td>
+        <td>约2026年8月</td>
+      </tr>
+      <tr>
+        <td class="hd">帕拉<span class="sub">维拉多孔迪＋贝伦</span></td>
+        <td>成熟，扩张中</td>
+        <td>1.277亿吨（全州）</td>
+        <td>散货（氧化铝、大豆、活牛）</td>
+        <td>VDC29／VDC04招标</td>
+        <td>2026年</td>
+      </tr>
+      <tr>
+        <td class="hd">苏阿佩（伯南布哥）<span class="sub">工业港区</span></td>
+        <td>成熟，全球运营商已入场</td>
+        <td>2420万吨（2026上半年：1370万吨）</td>
+        <td>液体／炼化、集装箱、整车</td>
+        <td>APM码头投入运营</td>
+        <td>2026年年中</td>
+      </tr>
+      <tr>
+        <td class="hd">巴伊亚<span class="sub">萨尔瓦多＋南方港</span></td>
+        <td>成熟＋已获融资的绿地项目</td>
+        <td>4290万吨（全州）</td>
+        <td>集装箱／邮轮；矿石／谷物／纸浆</td>
+        <td>FIOL第1标段工程重启</td>
+        <td>承诺于2026年12月</td>
+      </tr>
+    </table>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="cta-final">
+  <div class="wrap">
+    <div class="kick"><span class="num">13</span><span class="ln"></span><span class="eyebrow">下一步</span></div>
+    <h2 class="sh rv" style="font-size:34px;max-width:820px">四套论证，四个不同的时间窗口。正确的判读，取决于运营商愿意承担哪一种风险。</h2>
+    <p class="lead rv" style="margin-bottom:8px">一份更深入的行业判读与逐标的尽职调查，包括：</p>
+    <div class="team">
+      <div class="pill2"><b>Strategos</b> · 战略情报与论证架构</div>
+      <div class="pill2"><b>监管尽职调查</b> · Antaq、Ibama、商船队基金</div>
+      <div class="pill2"><b>运营商图谱</b> · 逐标的画像与意愿</div>
+    </div>
+    <div class="cta" style="margin-top:6px">
+      <a class="btn-g" href="mailto:fp@strategos.ia.br">预约高层会谈</a>
+      <button class="btn-o" onclick="window.print()">下载 PDF</button>
+    </div>
+
+    <div class="contact2" style="margin-top:36px">
+      <div>
+        <div class="nm">Fred Ponte</div>
+        <div class="rl">创始人、首席执行官兼首席战略官 · Strategos AI Consulting</div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:4px">
+        <a class="ch" href="tel:+5585981565633" style="text-decoration:none">+55 85 9 8156-5633</a>
+        <a class="ch" href="mailto:fp@strategos.ia.br" style="text-decoration:none">fp@strategos.ia.br</a>
+      </div>
+    </div>
+
+    <p class="disc">保密战略文件。本文件基于最新公开资料（Antaq、帕拉州码头公司、CDSA、苏阿佩工业港区、Codeba、Ibama、ANP、EPE、巴西港口与机场部、巴西交通部、Drewry、Alphaliner及专业媒体——2026年1月至7月）与Strategos竞争情报编制而成。除文中明确指出者外（苏阿佩／APM码头公司、南方港／Bamin），本文件所述全球运营商均未公开宣布对此处所析四个标的的投资意向；一切"运营商—标的"的对应关系均属前瞻性推断，由Strategos承担分析责任。截至本文件编制之日，亚马逊河口勘探作业（Morpho井）的结果尚未公布。文中货币换算采用近似汇率，仅供示意。本文件不构成投资建议，亦不能替代专业的法律、财务、技术或环境咨询意见。</p>
+
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:26px;padding-top:18px;border-top:1px solid var(--lined)">
+      <div><b style="color:#DCE4EE">STRATEGOS AI CONSULTING</b> &nbsp;·&nbsp; 巴西：下一个港口前沿</div>
+      <div style="color:var(--mut2);font-size:12.5px">2026年7月</div>
+    </div>
+  </div>
+</section>
+
+<!-- modal shell -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose" aria-label="关闭">&times;</button>
+    <div class="modal-tags" id="modalTags"></div>
+    <h3 id="modalTitle"></h3>
+    <div class="msub" id="modalSub"></div>
+    <div class="modal-stats" id="modalStats"></div>
+    <div class="modal-body" id="modalBody"></div>
+    <div class="modal-src" id="modalSrc"></div>
+  </div>
+</div>
+
+<svg style="display:none">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<script>
+const TAG_CLASS = {'事实':'fato','推断':'inf','假设':'hip'};
+function tagSpan(t){
+  return '<span class="tag '+(TAG_CLASS[t]||'hip')+'">'+t+'</span>';
+}
+
+const DETAILS = {
+
+s_brasil:{tag:['事实'],title:'创纪录的货物吞吐年',sub:'宏观概览 · 巴西',
+stats:[{v:'14亿吨',l:'2025年吞吐量'},{v:'+6.1%',l:'较2024年'},{v:'3.037亿吨',l:'仅沿海运输'}],
+body:`<p>2025年，巴西港口系统共吞吐14亿吨货物，创历史新高，较2024年增长6.1%。其中沿海运输（cabotagem）单项即达3.037亿吨，主要得益于第12.555/2025号法令（"BR do Mar"海运振兴计划），该计划将国际租船成本压低了20%至60%。</p>
+<p>这一增长并未集中于东南部：帕拉州（1.277亿吨，创纪录）、苏阿佩港（2420万吨）与巴伊亚州（4290万吨）合计已占全国总量的可观份额，且增速高于桑托斯港的历史平均水平。</p>`,
+src:'巴西国家水运管理局（Antaq）；巴西交通部，2026年'},
+
+s_combinado:{tag:['事实'],title:'四个标的的合计吞吐量',sub:'宏观概览 · 四州合计',
+stats:[{v:'约1.98亿吨',l:'2025年合计'},{v:'4个',l:'纳入分析的州'},{v:'约14%',l:'占全国总量比重'}],
+body:`<p>将2025年圣塔纳港（359万吨）、苏阿佩港（2420万吨）、帕拉州港口系统（1.277亿吨）与巴伊亚州（4290万吨）的吞吐量相加，约合1.98亿吨——约占巴西全年港口总量的14%，且全部集中在桑托斯—巴拉那瓜主轴之外的四个州。</p>
+<p>这一合计数汇总了差异极大的货种结构（谷物、氧化铝、炼厂液体、铁矿石、集装箱），不应被视为单一市场。它所证明的是：巴西港口版图上的"边缘地带"，在体量上已不再边缘。</p>`,
+src:'Antaq；CDSA；苏阿佩工业港区；CDP；Codeba，2025–2026年'},
+
+s_china:{tag:['事实'],title:'中国港口资本的推进',sub:'竞争情报 · 全球融资',
+stats:[{v:'240亿美元',l:'中国港口融资，2000–2025年'},{v:'168个',l:'覆盖90国的港口'},{v:'30%',l:'美洲占比，2020–25年'}],
+body:`<p>据《锚定全球雄心》（Anchoring Global Ambitions，AidData）报告，2000年至2025年间，中国向90个国家的168个港口投放了约240亿美元的贷款与赠款。其中美洲在该投资组合中的占比，从10.8%（2000–2020年）跃升至30%（2020–2025年）——为同期所有地区中增幅最大者。</p>
+<p>报告点名巴西与秘鲁为拉美地区最突出的目的地。这并非意向表述，而是一种已在进行中的资本配置格局，其具体证据即为招商局港口与中远海运对桑托斯10号集装箱码头（Tecon Santos 10）公开表达的兴趣。</p>`,
+src:'AidData《锚定全球雄心》，2026年；巴西对外政策观察站'},
+
+s_shanghai:{tag:['事实'],title:'上海：全球标尺',sub:'竞争情报 · 基准',
+stats:[{v:'5506万TEU',l:'上海，2025年（+6.9%）'},{v:'第16年',l:'连续位居全球第一'},{v:'约9倍',l:'为巴西最大港口的倍数'}],
+body:`<p>2025年，上海港集装箱吞吐量达5506万TEU（+6.9%），连续第16年蝉联全球最繁忙集装箱港口——领先第二位的新加坡（4466万TEU）达1000万TEU。</p>
+<p>没有任何一个巴西港口在这一量级上与之竞争，也无意如此：巴西最大的桑托斯港2025年吞吐量为590万TEU。此处的对比并非贬低本文所分析的标的，而是为了准确校准：这四个标的各自能够现实地吸引何种"体量"的全球运营商。</p>`,
+src:'Alphaliner；Drewry，2026年'},
+
+s_suapeapm:{tag:['事实'],title:'APM码头公司落子苏阿佩',sub:'苏阿佩 · 全球运营商已入场',
+stats:[{v:'R$16亿',l:'投资额'},{v:'40万TEU/年',l:'初期产能'},{v:'2026年年中',l:'投运时间'}],
+body:`<p>马士基集团（A.P. Moller–Maersk）旗下港口业务APM码头公司（APM Terminals）正投资16亿雷亚尔，在苏阿佩建设新集装箱码头，使该港区集装箱产能提升逾50%。工程由Piatec/HTB联营体承建，预计2026年年中投运，初期产能为每年40万TEU。</p>
+<p>该码头将成为马士基集团在拉丁美洲的首个100%电气化码头——这是ESG议程被真正落实、而非仅停留于宣示的一个有分量的信号。施工阶段创造500个直接岗位与2000个间接岗位；投运后约为350个直接岗位与1400个间接岗位。</p>`,
+src:'苏阿佩工业港区；Revista OE，2025年11月'},
+
+s_portosul:{tag:['事实'],title:'南方港：融资获批',sub:'巴伊亚 · 绿地项目解锁',
+stats:[{v:'R$65.9亿',l:'商船队基金批准额度'},{v:'15–18米',l:'设计水深'},{v:'2026年7月',l:'获批时间'}],
+body:`<p>2026年7月16日，巴西商船队基金理事会（CDFMM）在其会议上批准，向位于巴伊亚州伊列乌斯（Ilhéus）的南方港（Porto Sul）专用码头提供65.9亿雷亚尔融资。该码头将由巴伊亚矿业公司（Bamin）运营，并与西东一体化铁路（FIOL）衔接，设计水深15至18米，用于铁矿石、谷物与纸浆。</p>
+<p>此次批准恰逢葡萄牙Mota-Engil集团洽购Bamin控制权之际——商船队基金的信贷条件历来优于私营融资，这将使该笔交易更易达成。</p>`,
+src:'Movimento Econômico；Ilhéus Net，2026年7月'},
+
+s_petroleo:{tag:['假设'],title:'亚马逊河口盆地的潜在储量',sub:'阿马帕 · 勘探前沿',
+stats:[{v:'57亿桶',l:'EPE对该盆地的估算'},{v:'+34%',l:'对巴西已探明储量的潜在增幅'},{v:'0',l:'迄今取得确认结果的钻井数'}],
+body:`<p>巴西能源研究公司（EPE）估算，亚马逊河口（Foz do Amazonas）盆地可能蕴藏约57亿桶石油——据Itaú BBA分析，若属实将使巴西已探明储量增加34%，使巴西国家石油公司（Petrobras）的储量增加58%。这是一项盆地层面的地质估算，而非由钻井认证的储量。</p>
+<p><b>为何这是假设而非事实：</b>唯一在钻的探井（FZA-M-59区块的Morpho井）尚未完钻——目前预计完钻时间为2026年8月底——且巴西环境署（Ibama）已驳回Petrobras将同一许可延伸至另外三口井的申请。截至本文件成稿之日，既无产量结果，也无经确认的发现。</p>`,
+src:'EPE；Itaú BBA；InfoAmazonia，2025–2026年'},
+
+s_leiloes:{tag:['事实'],title:'联邦特许经营项目储备',sub:'宏观概览 · 招标议程',
+stats:[{v:'R$200亿',l:'预计投资规模'},{v:'约50个',l:'2026年前招标的新区域'},{v:'18个',l:'仅2026年一揽子中的码头数'}],
+body:`<p>巴西港口与机场部预计，到2026年将通过约50宗新的港口招标带动200亿雷亚尔投资，其中仅今年一揽子方案就包含18个码头——从穆库里佩港（塞阿拉州）到维拉多孔迪港（帕拉州），并涵盖桑托斯10号集装箱码头（圣保罗州，逾60亿雷亚尔，为该行业史上最大规模租赁）与伊塔瓜伊港（里约热内卢州，35亿雷亚尔，已完成授予）。</p>
+<p>以同时进行的招标数量衡量，这是巴西港口业迄今开启的最宽入场窗口——而它并不会等待本文件分析的四个标的自行成熟。</p>`,
+src:'巴西港口与机场部；Portal Barcarena，2025–2026年'},
+
+m_recorde:{tag:['事实'],title:'一个去中心化的纪录',sub:'宏观概览',
+stats:[{v:'14亿吨',l:'巴西，2025年'},{v:'1.277亿吨',l:'仅帕拉州'},{v:'9%',l:'占全国总量比重'}],
+body:`<p>2025年的全国纪录并非由传统的桑托斯—巴拉那瓜主轴推动。帕拉州一州即贡献1.277亿吨——占巴西全国货运总量的9%——使所谓"北弧"（Arco Norte）巩固为具有全国性、而非仅区域性分量的物流走廊。</p>
+<p>这一重心转移，正是支撑本文件核心论点的宏观背景：当今巴西港口系统边际增速最快的部分，位于东南部之外。</p>`,
+src:'Antaq；Agência Pará，2026年'},
+
+m_leiloes:{tag:['事实'],title:'特许经营议程的数字',sub:'宏观概览',
+stats:[{v:'R$200亿',l:'预计项目储备'},{v:'2个',l:'四个标的中已进入正式程序者'}],
+body:`<p>在所分析的四个标的中，已有两个进入正式程序并具备明确日期或批准文件：南方港（2026年7月融资获批）与维拉多孔迪港的VDC29/VDC04特许经营（预计2026年招标）。另外两个——苏阿佩与阿马帕勘探前沿——则通过直接私人投资或勘探不确定性推进，而非公开招标。</p>`,
+src:'巴西港口与机场部；CDFMM，2026年'},
+
+m_china:{tag:['事实'],title:'招商局与中远海运：已记录在案的意向',sub:'竞争情报',
+stats:[{v:'2家',l:'竞逐同一标的的中国运营商'},{v:'逾R$60亿',l:'桑托斯10号码头预计投资'},{v:'+50%',l:'规划产能扩张幅度'}],
+body:`<p>2026年1月，招商局港口高管走访巴西利亚各部门，正式表达了对桑托斯10号集装箱码头招标的兴趣——该项目为巴西港口史上最大规模租赁。与此同时，中远海运（全球第四大班轮公司）向巴西联邦审计法院提起申诉，以争取参与同一招标。</p>
+<p>两大中国集团就同一巴西标的同时展开竞争性角逐——这一格局，是本文件用以反驳"全球资本不看桑托斯主轴以外的巴西"这一观念的最有力论据。</p>`,
+src:'巴西对外政策观察站；CNN Brasil，2026年'},
+
+m_tonelagem:{tag:['事实','推断'],title:'TEU与吨位：排名为何会变',sub:'竞争情报 · 方法论',
+stats:[{v:'1.864亿吨',l:'桑托斯，2025年（货物总量）'},{v:'590万TEU',l:'桑托斯，2025年（仅集装箱）'},{v:'第39–40位',l:'仅按TEU排名的位次'}],
+body:`<p>全球港口排名几乎清一色采用TEU（集装箱标准箱）作为口径——但这一口径系统性地低估了巴西，因其对外贸易以散货（矿石、谷物、液体）为绝对主体。按货物总吨位计，桑托斯港2025年吞吐1.864亿吨；按TEU计则仅590万，全球位列第39至40位。</p>
+<p>本文件所分析的四个标的中，仅苏阿佩具备有分量的集装箱成分。其余三个——阿马帕、维拉多孔迪与南方港——现在是、且今后仍将是以<b>散货与能源</b>为主的标的。这意味着其天然的目标运营商未必是PSA或和记港口这类集装箱巨头，而更可能是专注于农业散货（中粮、邦吉、嘉吉）、矿产散货（淡水河谷、必和必拓、力拓）或能源的运营商。</p>`,
+src:'Antaq；Portos e Navios；Strategos分析'},
+
+ap_santana_op:{tag:['事实'],title:'圣塔纳港：创纪录的一年',sub:'阿马帕 · 现有运营',
+stats:[{v:'359万吨',l:'2025年（+13.5%）'},{v:'62.5%',l:'大豆占比'},{v:'68艘',l:'全年靠泊船舶'}],
+body:`<p>由圣塔纳码头公司（CDSA）运营的圣塔纳港，2025年以3,585,868吨的吞吐量收官，较2024年增长13.5%。大豆以62.5%的占比居首，其次为玉米（31.7%）。全年共接靠68艘船舶。</p>
+<p>此前三个完整年度（2022–2024年）该港合计吞吐920万吨（2022年240万吨；2023年360万吨；2024年320万吨）——2025年的走势突破了这一区间，确立了新的基准水平。</p>`,
+src:'圣塔纳码头公司（CDSA）；Portal Amazônia，2026年'},
+
+ap_santana_hidrovia:{tag:['事实'],title:'内河航道增速超过海港',sub:'阿马帕 · 内河航运',
+stats:[{v:'118万吨',l:'谷物驳船，2025年'},{v:'+35.5%',l:'较2024年'},{v:'+63.2%',l:'其中大豆增幅'}],
+body:`<p>2025年，CDSA经内河航运（谷物驳船）运送1,182,994吨，较2024年增长35.5%——增速快于海港本身。在该细分中，大豆增长63.2%，玉米增长42%。</p>
+<p>这一结果巩固了所谓"北方通道"（Rota Norte）作为中西部收成外运竞争性出海口的地位，尤其是来自巴西最大粮食产区马托格罗索州的货源，正与BR-163公路经米里蒂图巴（Miritituba）等传统走廊争夺份额。</p>`,
+src:'CDSA；阿马帕州圣塔纳市政府，2026年'},
+
+ap_santana_expansao:{tag:['事实'],title:'已签约的租赁与改造',sub:'阿马帕 · 扩建进行中',
+stats:[{v:'R$9000万',l:'MCP03（合同已签）'},{v:'R$1.5亿',l:'MCP01区域改造'},{v:'R$1200万',l:'道路铺装（新PAC计划）'}],
+body:`<p>该港目前运营两座栈桥（长度分别为200米与150米，水深均为11.5米）。2025–2026年期间，MCP03区域租赁合同已签署（投资约9000万雷亚尔），MCP01区域另规划1.5亿雷亚尔的改造。巴西港口与机场部还通过"新PAC"计划拨付1200万雷亚尔，用于港内道路与进港道路铺装。</p>
+<p>CDSA总裁Edival Tork表示，已有矿业公司表达了经该港启运矿石的意向——这一货种多元化方向尚未获得确认，但与阿马帕州相对于北部新兴矿业前沿的地理位置在技术上是吻合的。</p>`,
+src:'阿马帕州圣塔纳市政府；CDSA，2025–2026年'},
+
+ap_morpho:{tag:['事实'],title:'Morpho井：真实时间表，尚无结果',sub:'阿马帕 · 亚马逊河口',
+stats:[{v:'2025年10月',l:'Ibama颁发许可'},{v:'R$8.424亿',l:'累计作业成本'},{v:'约2026年8月',l:'修订后的完钻预计'}],
+body:`<p>2025年10月，Ibama向Petrobras颁发许可，允许在FZA-M-59区块钻探单口探井（Morpho）。2026年1月4日，作业因约1.8万升钻井液泄漏而中止；3月复工后，原预计开钻约五个月完成的作业，目前已延至近十个月，累计成本达8.424亿雷亚尔，修订后的完钻时间为2026年8月底。</p>
+<p>Petrobras总裁Magda Chambriard将这一审慎节奏归因于作业的开创性：这是一处此前没有任何产量的勘探前沿的首口井，水深约2000米且洋流强劲。Ibama已正式驳回Petrobras将同一许可延伸至另外三口备选井（Manga、Crotalus及Morpho延伸井）的申请，要求各井分别履行独立的许可程序。</p>
+<p><b>风险判读：</b>截至本文件成稿之日，既无发现、也无产量结果或经认证的储量——有的只是一口处于钻探收尾阶段、已有延期记录并发生过一起环境事故的探井。</p>`,
+src:'ONIP/Valor Econômico；ClimaInfo；InfoAmazonia；AEPET；ConectAmapá，2025–2026年'},
+
+ap_reservas:{tag:['假设'],title:'地质潜力与排队中的27个区块',sub:'阿马帕 · 前瞻情景',
+stats:[{v:'57亿桶',l:'EPE对该盆地的估算'},{v:'27个',l:'待许可的其余区块'},{v:'30亿美元',l:'Petrobras勘探预算2025–29年'}],
+body:`<p>除FZA-M-59区块外，亚马逊河口盆地另有27个区块等待许可：8个于2013年授出，19个于2025年6月轮次授出——后者之中，10个归Petrobras与埃克森美孚联营体，9个归雪佛龙与中国石油天然气集团（CNPC）。Petrobras的2025–2029年战略规划提出，将在赤道边缘（Margem Equatorial）钻探至多15口井，勘探预算为30亿美元。</p>
+<p>该盆地在地质上与圭亚那、苏里南沿海具有相似性——埃克森美孚已在后者的Stabroek区块发现逾110亿桶储量。这一类比助长了市场乐观情绪，但其本质正是如此：一项基于相似性的地质假设，而非对巴西沿海储量的确认。</p>
+<p><b>若获确认，对港口的含义：</b>商业性发现将在中期内需要一处专用的海上作业支持基地——平台补给、管材堆场、环境应急响应——而此类基础设施今日在阿马帕并不存在，且尚无任何专业运营商（Saipem、DOF Subsea、Edison Chouest）公开表示有意建设。</p>`,
+src:'EPE；Itaú BBA；路透社；ANP，2025–2026年'},
+
+pa_viladoconde:{tag:['事实'],title:'维拉多孔迪港：四十年的区域引领',sub:'帕拉 · 现有运营',
+stats:[{v:'1530万吨',l:'2025年1–9月'},{v:'47%',l:'占CDP管辖货量比重'},{v:'596艘',l:'九个月内靠泊船舶'}],
+body:`<p>位于巴尔卡雷纳（Barcarena）、由帕拉州码头公司（CDP）运营的维拉多孔迪港，于2025年迎来投运四十周年。当年1月至9月，该港吞吐约1530万吨——占CDP全部管辖货量的47%——主要货种为氧化铝、铝土矿、大豆、烧碱与化肥，期间共靠泊596艘船舶。</p>
+<p>该港被公认为巴西最大的活牛出口港，主要供应国际市场，尤以中东为最。进入2026年上半年，其吞吐量仍保持在接近1000万吨的水平，使该码头稳居巴西最繁忙港口之列。</p>`,
+src:'帕拉州码头公司（CDP）；ZÉ DUDU，2025–2026年'},
+
+pa_concessoes:{tag:['事实'],title:'两项已列入日程的联邦特许经营',sub:'帕拉 · 招标进行中',
+stats:[{v:'R$7.16亿',l:'VDC29（植物性散货）'},{v:'700万吨/年',l:'VDC29设计产能'},{v:'R$1300万',l:'VDC04（矿产散货）'}],
+body:`<p>VDC29码头——一处占地67,448平方米、用于固体植物性散货（大豆、玉米）装卸与仓储的绿地项目——已列入巴西港口与机场部的招标日程，投资额为7.1603亿雷亚尔，设计产能达每年700万吨。该码头此前已出现在2023年与2024年的规划文件中却未获推进；目前预期为2025年招标、2026年投运。</p>
+<p>面向固体矿产散货的VDC04投资规模则小得多（1300万雷亚尔），占地32,357平方米，租赁期10年，预计于2026年第四季度招标。二者同属更广泛联邦一揽子方案下、分布于帕拉与阿马帕两州的五个专用码头组合。</p>`,
+src:'Portal Barcarena；巴西港口与机场部，2025–2026年'},
+
+pa_energia:{tag:['事实'],title:'维拉多孔迪港作为新兴能源枢纽',sub:'帕拉 · 多元化',
+stats:[{v:'2座',l:'天然气热电厂'},{v:'SIN',l:'已接入国家互联电网'}],
+body:`<p>近年来，该港还确立了能源枢纽的地位：由巴尔卡雷纳电力公司（Celba）牵头建设的两座天然气热电厂已接入巴西国家互联电网（SIN）。天然气正是经由该港本身进入帕拉州——用特许运营方自己的话说，这是区域能源结构的一次战略性转变。</p>`,
+src:'帕拉州码头公司（CDP），2025年'},
+
+pa_cop30:{tag:['事实'],title:'COP30留下的基础设施遗产',sub:'帕拉 · 贝伦',
+stats:[{v:'R$2.6亿',l:'奥特罗港重启投入'},{v:'R$40–70亿',l:'预计投资总额'},{v:'2025年11月',l:'大会举办时间'}],
+body:`<p>2025年11月在贝伦举办的COP30（第30届联合国气候变化大会），催生了被巴西港口与机场部自身定性为"永久性遗产"而非一次性办会支出的投资。此前已停运的奥特罗港（Porto de Outeiro）以2.6亿雷亚尔完成整体修复，并在大会期间接靠了大型远洋邮轮。位于瓜雅拉湾（Baía do Guajará）沿岸的"未来港II"（Porto Futuro II）滨水改造，在大会前完工度已达99%，在500米河岸线上整合了餐饮、文化与时尚业态。</p>
+<p>投资总额估算区间为40亿雷亚尔（联邦工程）至70亿雷亚尔（含州级交通、环卫、安防与城市更新），直接或间接惠及逾80万人。拥有200余套公寓的"领导人村"在会后转为州行政中心。</p>`,
+src:'Agência Gov；巴西众议院；Pará Online，2025–2026年'},
+
+pa_cruzeiros:{tag:['推断'],title:'贝伦作为新兴邮轮目的地',sub:'帕拉 · 前瞻情景',
+stats:[{v:'6000人',l:'COP30期间两艘邮轮载客量'}],
+body:`<p>随着奥特罗港具备接靠大型远洋邮轮的能力——COP30期间已有两艘合计可载6000人的邮轮在此靠泊——巴西港口与机场部公开表达了将贝伦打造为"巴西大邮轮航线"、而不仅是会期目的地的抱负。</p>
+<p>这是基于真实基础设施与公开表态的合理推断，但尚非既成事实：要把为单一活动配置的接待能力转化为常态化的商业邮轮季，需要与船东（MSC、歌诗达、皇家加勒比）签署合同，而截至本文件成稿之日，并无专门针对贝伦的此类合同记录在案。</p>`,
+src:'Agência Gov；abcdoabc，2025年11月'},
+
+pe_volume:{tag:['事实'],title:'苏阿佩跃升为第四大公共港口',sub:'苏阿佩 · 现有运营',
+stats:[{v:'2420万吨',l:'2025年'},{v:'1370万吨',l:'2026年上半年（+25.6%）'},{v:'第4位',l:'全国公共港口排名'}],
+body:`<p>苏阿佩工业港区2025年吞吐2420万吨，并在2026年上半年单期即加速至13,726,969吨——较2025年同期增长25.6%。液体散货（主要为阿布雷乌-利马炼油厂的原油及成品油）占总量的66.6%（914万吨，+40.1%）；集装箱为333,786TEU（基本持平）；固体散货（小麦、熟料、焦炭）799,510吨（+39%）；另有33,779辆汽车，多来自Stellantis位于戈亚纳（Goiana）的整车基地。</p>
+<p>凭借这一表现，苏阿佩在巴西公共港口货运量排名中由第六位升至第四位，仅次于桑托斯、巴拉那瓜与伊塔瓜伊。</p>`,
+src:'Antaq；CBN Recife；Jamildo，2026年'},
+
+pe_apm:{tag:['事实'],title:'APM的100%电气化码头',sub:'苏阿佩 · 投资进行中',
+stats:[{v:'R$16亿',l:'投资额'},{v:'40万TEU/年',l:'初期产能'},{v:'500 + 350',l:'直接岗位（施工＋运营）'}],
+body:`<p>APM码头公司（马士基集团）宣布投资16亿雷亚尔，由Piatec/HTB联营体承建苏阿佩新集装箱码头。该新设施将使港区集装箱装卸产能提升逾50%，预计2026年年中投运，初期产能为每年40万TEU。</p>
+<p>该码头将成为集团在拉丁美洲的首个100%电气化码头。施工阶段创造500个直接岗位与2000个间接岗位；运营阶段约350个直接岗位与1400个间接岗位——这是巴西东北部港口迄今获宣布的最重要私人投资之一。</p>`,
+src:'Revista OE，2025年11月'},
+
+pe_dragagem:{tag:['事实'],title:'至2030年R$18亿基础设施投入',sub:'苏阿佩 · 扩建',
+stats:[{v:'R$18亿',l:'至2030年投资计划'},{v:'16.2米',l:'疏浚后水深'},{v:'18万平方米',l:'扩建后的后方堆场'}],
+body:`<p>苏阿佩计划在2030年前投入约18亿雷亚尔用于基础设施，仅2025年一年就已投放逾3.2亿雷亚尔。内航道疏浚由Van Oord/Jan De Nul联营体施工（约2亿雷亚尔），将清除380万立方米泥沙，使水深达到16.2米。</p>
+<p>在后方港区，Movecta投入逾1亿雷亚尔，将其作业面积由9.6万平方米扩至18万平方米，成为伯南布哥州保税区内面积最大的后方港区运营商——服务于机械、化工、塑料、饮料与汽车货类。港区管理方同时正在招引绿氢工厂，以推动本地能源结构多元化。</p>`,
+src:'Portal Logweb；Tecnologística，2025–2026年'},
+
+ba_salvador:{tag:['事实'],title:'萨尔瓦多：全球效率领先的集装箱码头之一',sub:'巴伊亚 · 现有运营',
+stats:[{v:'56万TEU',l:'2025年'},{v:'45.5%',l:'占该区域外贸集装箱比重'},{v:'16米',l:'水深；800米岸线'}],
+body:`<p>位于万圣湾（Baía de Todos os Santos）的萨尔瓦多港，2025年吞吐逾56万TEU，占该区域外贸集装箱量的45.5%——其码头（TECON）在国际基准评比中位居全球效率最高之列。2025年上半年，该港累计吞吐310万至320万吨，超越阿拉图港（Aratu）跃居该州公共港口首位。</p>
+<p>该港距卡马萨里（Camaçari）石化基地40公里，并与BR-324公路相连。近期投资包括疏浚至15–16米、万圣湾快速路、新客运码头以及小麦接收设施的现代化改造。</p>`,
+src:'Codeba；A Tarde；Alô Alô Bahia，2025–2026年'},
+
+ba_cruzeiros:{tag:['事实'],title:'萨尔瓦多同时也是海上旅游资产',sub:'巴伊亚 · 多元化',
+stats:[{v:'逾20万人次',l:'2024/25航季旅客'},{v:'58艘次',l:'2025/26航季预计靠泊'}],
+body:`<p>2024/25邮轮季为萨尔瓦多带来逾20万人次旅客；2025/26航季预计靠泊58艘次，其中包括MSC Grandiosa（该季19个航次）与MSC Seaview的常态化挂靠。小麦、纸浆与水果构成该港其余货种——它也是巴西最大的水果出口港之一。</p>`,
+src:'Codeba，2025–2026年'},
+
+ba_sistemaba:{tag:['事实'],title:'一个集中于私营码头的体系',sub:'巴伊亚 · 行业结构',
+stats:[{v:'4290万吨',l:'巴伊亚合计，2025年（-1%）'},{v:'94%',l:'集中于4个码头'},{v:'第2位',l:'东北地区最大港口体系排名'}],
+body:`<p>2025年巴伊亚州港口合计吞吐约4290万吨（较2024年-1%），为东北地区第二大——落后于马拉尼昂州（因铁矿石），但高于苏阿佩（2590万吨）与佩塞姆（约2000万吨）。1%的回落与液体散货周期及石化产品下滑有关。</p>
+<p>四个码头占据全州94%的吞吐量：马德雷德德乌斯（Madre de Deus，49.5%）、科特吉佩码头（Cotegipe，17.4%）、阿拉图港（13.2%）与萨尔瓦多港（12.7%）。公共港口合计1160万吨，其中萨尔瓦多（-8.8%）、阿拉图（-13.3%）与伊列乌斯（-7.1%）均告下滑——部分为科特吉佩码头（+27.8%）与恩塞阿达码头（Enseada，+44%，基数较小）的增长所抵消。</p>`,
+src:'Bahia Econômica；Antaq，2026年'},
+
+ba_portosul:{tag:['事实'],title:'南方港：四者中融资最落地的绿地项目',sub:'巴伊亚 · 前瞻情景',
+stats:[{v:'R$65.9亿',l:'2026年7月获FMM批准'},{v:'15–18米',l:'设计水深'},{v:'15个',l:'同次会议获批项目数'}],
+body:`<p>2026年7月16日，商船队基金理事会批准向伊列乌斯的南方港专用码头提供65.9亿雷亚尔融资——该笔批准属于一揽子15个、合计108亿雷亚尔的项目，分布于亚马孙、帕拉、阿马帕、托坎廷斯、巴伊亚、巴拉那、南里奥格兰德、里约热内卢、圣保罗与圣卡塔琳娜等州。</p>
+<p>该码头由巴伊亚矿业公司（Bamin）运营，设计水深15至18米，用于铁矿石、谷物与纸浆，并与西东一体化铁路（FIOL）衔接。市场将此次融资批准解读为有利于Bamin控制权向葡萄牙Mota-Engil的转让，因为商船队基金的融资条件历来优于私营信贷。</p>`,
+src:'Movimento Econômico；Bahia Econômica；Ilhéus Net，2026年7月'},
+
+ba_fiol:{tag:['事实','推断'],title:'FIOL：1,527公里，三种截然不同的速度',sub:'巴伊亚 · 决定成败的铁路',
+stats:[{v:'1,527公里',l:'全长（伊列乌斯–菲格罗波利斯）'},{v:'537公里',l:'第1标段（伊列乌斯–卡埃蒂特）'},{v:'2031年',l:'预计全线完工'}],
+body:`<p>西东一体化铁路（FIOL）以1,527公里宽轨，连接伊列乌斯的南方港与托坎廷斯州菲格罗波利斯（Figueirópolis）的南北铁路。第1标段（伊列乌斯–卡埃蒂特，537公里，途经19个市）于2021年由Bamin中标，但工程推进缓慢并于2025年中止——目前预期由私营联营体重启，经"新PAC"计划投入70亿雷亚尔，相关方案正由巴西陆路运输管理局（ANTT）与Mota-Engil集团审议。卢拉总统已要求该标段于2026年12月前交付。</p>
+<p>第2标段（卡埃蒂特–巴雷拉斯）由联邦政府负责，在2025年9月发布新招标后复工。第3标段（巴雷拉斯–菲格罗波利斯）连施工许可都尚未取得——工程尚未开工。三个标段贯通后的完整铁路，恐难在2031年前建成。</p>
+<p><b>其意义所在：</b>卡埃蒂特的Pedra de Ferro矿（铁品位65%）目前因缺乏外运通道，产量被限制在每年约100万吨；一旦港口与铁路到位，设计产能将升至每年1800万吨——近18倍的跃升，但其前提是那些今日推进速度截然不同的工程能够如期完成。</p>`,
+src:'Click Petróleo e Gás；标普全球商品洞察；Alô Alô Bahia，2025–2026年'},
+
+ci_china:{tag:['事实'],title:'招商局港口＋中远海运港口',sub:'竞争情报 · 运营商画像',
+stats:[{v:'5100–6100万TEU',l:'招商局（按权益调整）'},{v:'约5400万TEU',l:'中远海运港口'},{v:'第4位',l:'全球班轮公司排名（中远）'}],
+body:`<p>中国两大港口集团正公开竞逐桑托斯10号集装箱码头：招商局于2026年1月在巴西利亚的会晤中表达兴趣，中远海运则于2026年向巴西联邦审计法院正式提起申诉。二者均受益于庞大的国内货量，叠加与中国贸易政策相绑定、持续扩张的国际布局。</p>
+<p><b>与四个标的的匹配度：</b>维拉多孔迪与南方港的散货结构（谷物、铁矿石、氧化铝），与中粮国际已在桑托斯展示的纵向一体化逻辑（中国境外最大农业码头，年吞吐1400万吨）契合度更高，而非纯集装箱模式。这使二者成为一场对话的天然候选标的——对话的主题不应仅限于桑托斯10号码头。</p>`,
+src:'巴西对外政策观察站，2026年'},
+
+ci_maersk:{tag:['事实','推断'],title:'APM码头公司／马士基',sub:'竞争情报 · 运营商画像',
+stats:[{v:'R$16亿',l:'已在苏阿佩投入'},{v:'第1个',l:'集团在拉美的100%电气化码头'}],
+body:`<p>APM码头公司并非巴西东北部的假想进入者——凭借苏阿佩新码头，它已是一项在建的既成事实。该集团在全球以网络逻辑运营（与MSC组成的2M联盟为全球三大航运联盟之一），因此考虑一个与苏阿佩互补、而非竞争的第二个区域标的，在战略上是自洽的。</p>
+<p>这是基于企业行为模式（按区域进行模块化扩张）所作的推断，而非该公司就本文件其余三个标的所宣布的意向。</p>`,
+src:'Revista OE；Strategos分析，2025–2026年'},
+
+ci_dpworld:{tag:['事实','推断'],title:'迪拜环球港务集团（DP World）',sub:'竞争情报 · 运营商画像',
+stats:[{v:'福塔莱萨（2027）',l:'公司已点名'},{v:'马瑙斯（2026）',l:'公司已点名'},{v:'桑托斯',l:'现有运营'}],
+body:`<p>DP World已在桑托斯运营，并在其巴西官网发布的公告中，明确点名马瑙斯（2026年）与福塔莱萨（2027年）为北部／东北部的扩张地点——取代了此前的笼统表述。马瑙斯与福塔莱萨，连同贝伦与圣塔纳，同处"北弧"这一地理轴线之上。</p>
+<p>将这一逻辑延伸至贝伦或圣塔纳，是合理的地理推断，而非该公司就阿马帕或帕拉所公开表达的意向——但这恰恰是一次直接的探索性对话所应验证的那类格局。</p>`,
+src:'DP World巴西（官方网站）；Strategos分析，2025年'},
+
+ap_pauta:{tag:['事实','推断'],title:'圣塔纳港的货种集中度',sub:'阿马帕 · 结构性风险',
+stats:[{v:'94.2%',l:'大豆＋玉米合计'},{v:'62.5%',l:'仅大豆'},{v:'5.8%',l:'其余全部货种'}],
+body:`<p>2025年，大豆（62.5%）与玉米（31.7%）合计占圣塔纳港全部过港量的94.2%。其余所有货种相加——渔获、木材、矿石、杂货——仅为5.8%。</p>
+<p><b>为何这构成风险，而不只是一项特征：</b>具备这种集中度的港口，同时暴露于收成周期（年内季节性）、两种相互关联的大宗商品的国际价格，以及由第三方作出的物流决策——中西部生产者每一季都在"北方通道"与传统走廊之间作出选择，而这一选择并不由港口掌控。</p>
+<p>矿业公司关于矿石启运的意向，以及关于设立阿马帕出口加工区的讨论，都是对这一集中度的回应尝试——但截至本文件成稿之日，二者均未落地。</p>`,
+src:'CDSA；Strategos分析，2026年'},
+
+pa_concentracao:{tag:['事实'],title:'维拉多孔迪港作为重心所在',sub:'帕拉 · 运营结构',
+stats:[{v:'47%',l:'占CDP管辖货量比重'},{v:'1530万吨',l:'2025年1–9月'},{v:'596艘',l:'九个月内靠泊船舶'}],
+body:`<p>维拉多孔迪一港即集中了帕拉州码头公司全部管辖货量的47%——这意味着，CDP的业绩在实践中就是维拉多孔迪的业绩。氧化铝、铝土矿、大豆、烧碱与化肥构成其货种核心，2025年九个月内共靠泊596艘船舶。</p>
+<p>与阿马帕不同，此处的集中是<b>码头</b>层面的，而非<b>货种</b>层面的：其货种结构本身已在矿产、农业、化工与活体动物之间实现分散。这是一种结构上更具韧性的配置——任何单一大宗商品的下滑，都不会拖垮整个港口。</p>`,
+src:'帕拉州码头公司（CDP），2025–2026年'},
+
+pe_crescimento:{tag:['事实','推断'],title:'苏阿佩增长中的悖论',sub:'苏阿佩 · 分析判读',
+stats:[{v:'+40.1%',l:'液体散货'},{v:'+25.6%',l:'港口总量'},{v:'约0%',l:'集装箱（TEU）'}],
+body:`<p>苏阿佩2026年上半年的加速增长，几乎全部来自液体散货（+40.1%）与固体散货（+39%）。集装箱——333,786TEU——则基本持平。</p>
+<p><b>值得关注的判读是：</b>APM码头公司恰恰把16亿雷亚尔投在了不增长的那个板块。这并非自相矛盾——这正是其投资论证。一个饱和或技术落后的码头，无论需求如何都会限制货量；其押注在于：新增产能（+50%）与电气化码头的效率，将释放现有基础设施无法承接的增长。</p>
+<p>对于正在评估苏阿佩的第二家运营商而言，这意味着集装箱这扇窗自2026年年中起将被占据——而剩余的机会存在于固体散货、后方港区作业与增值物流之中。</p>`,
+src:'Antaq；Revista OE；Strategos分析，2026年'},
+
+ba_variacao:{tag:['事实','推断'],title:'公共港口下滑，私营码头增长',sub:'巴伊亚 · 决定性判读',
+stats:[{v:'−1%',l:'全州合计'},{v:'+27.8%',l:'科特吉佩码头（私营）'},{v:'−13.3%',l:'阿拉图港（公共）'}],
+body:`<p>2025年巴伊亚州总量回落1%，但这一数字掩盖了内部的显著分化：公共港口持续下滑——萨尔瓦多（−8.8%）、阿拉图（−13.3%）、伊列乌斯（−7.1%）——而私营码头则在推进：科特吉佩（+27.8%）与恩塞阿达（+44%，尽管基数较小）。</p>
+<p><b>对进入模式的含义：</b>在一个94%货量已由四个码头承接、且增长恰恰发生在私营板块的州，最可能的进入路径并非去争夺公共港口的租赁权，而是专用码头（TUP），或收购既有私营资产的股权。作为一处专用码头，南方港与这一格局是吻合的；它成为那个解锁了融资的项目，并非巧合。</p>`,
+src:'Bahia Econômica；Antaq；Strategos分析，2026年'},
+
+inc_sudam:{tag:['事实'],title:'SUDAM与SUDENE：企业所得税减免75%',sub:'区域性激励 · 覆盖四州',
+stats:[{v:'75%',l:'企业所得税减免幅度'},{v:'10年',l:'享受期限'},{v:'2028年12月31日',l:'申报截止日'}],
+body:`<p>所分析的四个州获得全覆盖：阿马帕与帕拉由SUDAM（亚马逊开发署）覆盖，伯南布哥与巴伊亚由SUDENE（东北开发署）覆盖。两者均按经营利润计算，给予企业所得税及不可退还附加税75%的减免，期限为10年。</p>
+<ul><li><b>适用条件：</b>项目须位于并运营于该机构辖区之内；所属行业须属优先领域（第4,213/2002号法令明确将基础设施列入）；且企业须选择"实际利润"计税方式。</li>
+<li><b>期限：</b>项目须在2028年12月31日前完成申报并获批——考虑到审核周期，这使2026–2027年成为实际的架构窗口期。</li>
+<li>企业须在工龄保障基金（FGTS）缴纳、联邦税及联邦欠税登记方面保持合规。</li></ul>`,
+src:'SUDENE；SUDAM；第2,199-14/2001号临时措施；第4,213/2002号法令'},
+
+inc_reporto:{tag:['事实'],title:'Reporto：港口资本品税负减免',sub:'联邦激励 · 行业专项',
+stats:[{v:'第11,033/2004号法',l:'法律依据'},{v:'2028年12月31日',l:'现行有效期'},{v:'约R$50',l:'每放弃R$1税收所带动的投资（官方估算）'}],
+body:`<p>《港口基础设施现代化与扩建激励税制》对港口与铁路行业合格受益方购买或进口、用于固定资产的机械、设备及货物，暂免征收联邦税。第14,787/2023号法将其有效期延长至2028年12月31日，并将受益方范围扩大至疏浚企业、二线保税场所与职业培训中心。</p>
+<p><b>需注意之处：</b>资格认定须由联邦税务局出具行政声明文书（ADE）予以正式确认，平均审核周期为60天，且享受该待遇须以资产专用及其留存于资产负债表为条件。目前另有将该优惠逐步降至90%的提案在推进中。集装箱堆场（Depot）与出口保税场所（Redex）从未被纳入该税制。</p>`,
+src:'第11,033/2004号法；第14,787/2023号法；巴西联邦税务局；巴西交通部'},
+
+inc_fmm:{tag:['事实'],title:'商船队基金（FMM）',sub:'长期融资',
+stats:[{v:'R$65.9亿',l:'2026年7月批予南方港'},{v:'R$108亿',l:'同次会议一揽子总额'},{v:'15个',l:'同时获批项目数'}],
+body:`<p>商船队基金是巴西水运基础设施长期信贷的主要来源，其条件历来优于私营融资。在2026年7月16日的会议上，理事会批准了15个项目、合计108亿雷亚尔，分布于亚马孙、帕拉、阿马帕、托坎廷斯、巴伊亚、巴拉那、南里奥格兰德、里约热内卢、圣保罗与圣卡塔琳娜等州——其中南方港以65.9亿雷亚尔成为最大单项。</p>
+<p>该批项目的地理分布本身即是一项情报要点：本文件所分析的四个州中有三个（帕拉、阿马帕与巴伊亚）出现在同一批次的批准名单上。</p>`,
+src:'CDFMM；Movimento Econômico，2026年7月'},
+
+inc_reinvest:{tag:['事实'],title:'再投资存款',sub:'区域性激励 · 补充机制',
+stats:[{v:'30%',l:'应缴企业所得税比例'},{v:'BNB／Basa',l:'受托存款机构'}],
+body:`<p>作为75%减免的补充机制：企业可将应缴企业所得税的30%存入东北银行（SUDENE辖区）或亚马逊银行（SUDAM辖区）的专户，专项用于对本项目的强制性再投资。</p>
+<p>实践中，这一机制将税负转化为同一区域内的扩张资本——对遵循长周期渐进扩建的港口项目而言尤为适配。</p>`,
+src:'SUDENE；SUDAM'},
+
+inc_zpe:{tag:['事实','假设'],title:'出口加工区：何者已存在，何者仍是法案',sub:'特殊海关制度 · 如实判读',
+stats:[{v:'11个',l:'巴西已获批的出口加工区'},{v:'0个',l:'阿马帕在运营者'},{v:'2007年起的法案',l:'马卡帕／圣塔纳园区状态'}],
+body:`<p>巴西出口加工区制度（第11,508/2007号法，经第14,184/2021号法修订）对用于出口生产的资本品与原料暂免征收联邦税，是当今吸引生产性投资最有效的工具之一——国内标杆为塞阿拉州佩塞姆的自贸区。</p>
+<p><b>本文件有意记录在案的保留意见：</b>阿马帕的出口加工区<b>在运营层面并不存在</b>。针对马卡帕／圣塔纳的提案见于第306/2007号法案，其最后一次实质性推进为2011年；一份新提案于2023年在联邦参议院区域发展委员会获得通过，州政府亦表态称有意"加速"该项目。上述任何一步，都不等同于一个已建成运营的出口加工区。</p>
+<p>把阿马帕的出口加工区当作可用激励来对待，将构成尽职调查上的失误——它今天是一项立法假设，而非可资利用的竞争优势。</p>`,
+src:'第11,508/2007号法；巴西联邦参议院；Sebrae/阿马帕；Agência Amapá，2023–2026年'},
+
+inc_reforma:{tag:['事实','推断'],title:'财税窗口与税制改革的时钟',sub:'时间表 · 横向风险',
+stats:[{v:'2026年',l:'试运行年（CBS 0.9%·IBS 0.1%）'},{v:'2027年',l:'开始实际征收'},{v:'−10%',l:'联邦激励一次性线性削减'}],
+body:`<p>2026年被设计为巴西税制改革的总演练：依据第214/2025号补充法第348条，企业须在税务凭证上分别标示0.9%的CBS与0.1%的IBS，但只要履行附随义务即可免于实际缴纳。在2025年过货量达14亿吨的港口码头，这一试运行年正逐票揭示2027年将到来的税单规模。</p>
+<p>此外还需叠加：将联邦激励一次性线性削减10%的第224/2025号补充法；将于2028年12月31日到期的Reporto税制；以及同样为2028年12月31日的SUDAM／SUDENE申报截止日。石油行业已通过Repetro制度获得延至2040年的保障——港口业迄今争取这一先例而未果。</p>
+<p><b>时间表判读：</b>在2026–2027年完成架构的进入方案，所锁定的条件将实质性优于推迟至2029年的决策。在本文件分析的所有因素中，这是唯一一个对四个标的同等施压的时钟。</p>`,
+src:'第214/2025号补充法；第224/2025号补充法；第14,787/2023号法；Conjur，2026年7月'}
+
+};
+
+// ---------- modal open/close ----------
+const overlay = document.getElementById('modalOverlay');
+function openDetail(key){
+  const d = DETAILS[key];
+  if(!d) return;
+  document.getElementById('modalTags').innerHTML = d.tag.map(tagSpan).join('');
+  document.getElementById('modalTitle').textContent = d.title;
+  document.getElementById('modalSub').textContent = d.sub;
+  document.getElementById('modalStats').innerHTML = d.stats.map(s=>
+    '<div class="m"><div class="v">'+s.v+'</div><div class="l">'+s.l+'</div></div>').join('');
+  document.getElementById('modalBody').innerHTML = d.body;
+  document.getElementById('modalSrc').textContent = '来源：'+d.src;
+  overlay.classList.add('open');
+  document.body.classList.add('modalopen');
+}
+function closeDetail(){
+  overlay.classList.remove('open');
+  document.body.classList.remove('modalopen');
+}
+document.addEventListener('click', e=>{
+  const el = e.target.closest('[data-detail]');
+  if(el){ openDetail(el.getAttribute('data-detail')); return; }
+  if(e.target === overlay) closeDetail();
+});
+document.getElementById('modalClose').addEventListener('click', closeDetail);
+document.addEventListener('keydown', e=>{ if(e.key==='Escape') closeDetail(); });
+
+// ---------- map: click a port node to jump to its section ----------
+document.querySelectorAll('.mapnode.port-node').forEach(node=>{
+  const anchor = node.getAttribute('data-anchor');
+  function go(){
+    const target = document.getElementById(anchor.replace('section-',''));
+    if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
+  }
+  node.addEventListener('click', go);
+  node.addEventListener('keydown', e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); go(); } });
+});
+
+// ---------- scroll reveal ----------
+const revealObserver = new IntersectionObserver(entries=>{
+  entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('in'); });
+},{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>revealObserver.observe(el));
+
+// ---------- animate bars/fills once visible ----------
+function animateWithin(root){
+  root.querySelectorAll('.bar[data-h]').forEach(b=>{ b.style.height = b.getAttribute('data-h')+'%'; });
+  root.querySelectorAll('.fill[data-w]').forEach(b=>{ b.style.width = b.getAttribute('data-w')+'%'; });
+  root.querySelectorAll('.hbar-fill[data-w]').forEach(b=>{ b.style.width = b.getAttribute('data-w')+'%'; });
+}
+const animObserver = new IntersectionObserver(entries=>{
+  entries.forEach(e=>{ if(e.isIntersecting){ animateWithin(e.target); animObserver.unobserve(e.target); } });
+},{threshold:.25});
+document.querySelectorAll('.panel, .stripwrap').forEach(el=>animObserver.observe(el));
+
+</script>
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
